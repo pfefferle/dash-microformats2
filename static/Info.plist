@@ -11,7 +11,7 @@
 	<key>DashDocSetFamily</key>
 	<string>dashtoc</string>
 	<key>dashIndexFilePath</key>
-	<string>microformats.org/wiki/microformats2.html</string>
+	<string>index.html</string>
 	<key>isDashDocset</key>
 	<true/>
 </dict>

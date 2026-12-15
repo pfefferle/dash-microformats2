@@ -1,56 +1,29 @@
 # dash-microformats2
 
-dash-microformats2 is a docset for [Dash.app][] containing the latest [Microformats2 specs](http://microformats.org/wiki/microformats2).
+dash-microformats2 is a docset for [Dash](https://kapeli.com/dash) with the [microformats2](https://microformats.org/wiki/microformats2) pages of the microformats wiki:
+
+* the objects, like [h-card](https://microformats.org/wiki/h-card) or [h-entry](https://microformats.org/wiki/h-entry), and their properties
+* the guides, like the [parsing specification](https://microformats.org/wiki/microformats2-parsing) or the [FAQ](https://microformats.org/wiki/microformats2-faq)
 
 ![](screenshot.png)
 
 ## Installing
 
-Install by opening Dash.app preferences, switch to `Downloads`, click `+`, and enter the feed URL
+Open the preferences of Dash, switch to `Downloads`, click `+` and enter the feed URL
 `https://raw.githubusercontent.com/pfefferle/dash-microformats2/master/microformats2.xml`.
-
-<a href="dash-feed://https%3A%2F%2Fraw.githubusercontent.com%2Fpfefferle%2Fdash-microformats2%2Fmaster%2Fmicroformats2.xml"><img src="https://img.shields.io/badge/install-docset-green.svg" /></a>
 
 ## Build
 
-The scripts need [HTTrack](https://www.httrack.com/) and Python 3 with the packages from `requirements.txt` (`$ pip install -r requirements.txt`).
+The build needs Python 3 with the packages from `requirements.txt` (`$ pip install -r requirements.txt`).
 
-To rebuild or update this docset run the following commands in the following order:
+`$ ./build.py` downloads the pages to `cache`, generates `Microformats2.docset` and packs `microformats2.tgz`. With `--cached` it uses the pages of the last download.
 
-1. `$ ./sync.sh` to mirror the newest version of the specs to `cache/site`
-1. `$ ./rebuild.py` to generate `Microformats2.docset` from the mirrored pages and the files in `static`
-1. `$ ./pack.sh` to build the tgz file for a new release
-
-The generated files are not part of the repository. To get the docset without building it, install the feed or download the tgz file of the [latest release](https://github.com/pfefferle/dash-microformats2/releases/latest).
+New pages are added automatically, if they are linked in the wiki. The build fails if the markup of the wiki changed.
 
 ## Release
 
-Run the "Release docset" workflow on the `master` branch and enter the new version. It builds the docset from the live wiki, creates the GitHub release and updates `microformats2.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
+Run the "Release docset" workflow on the `master` branch and enter the new version. It builds the docset from the latest pages, creates the GitHub release and updates `microformats2.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
 
-## Changelog
+## Licenses
 
-### 1.2.0
-
-* added support for properties
-* removed external dependencies (stylesheets and javascript)
-
-### 1.1.0
-
-* added guides
-* added sections
-
-### 1.0.0
-
-* initial version
-
-## Thanks
-
-The [`sync.sh`][] and [`rebuild.py`][] scripts are based on [@willnorris][]' awesome [RFCDash Docset][] versions.
-
-[Dash.app]: http://kapeli.com/dash
-[open an issue]: https://github.com/pfefferle/dash-microformats2/issues
-[`pack.sh`]: https://github.com/pfefferle/dash-microformats2/blob/master/pack.sh
-[`sync.sh`]: https://github.com/pfefferle/dash-microformats2/blob/master/sync.sh
-[`rebuild.py`]: https://github.com/pfefferle/dash-microformats2/blob/master/rebuild.py
-[@willnorris]: https://willnorris.com
-[RFCDash Docset]: https://github.com/willnorris/rfcdash
+The specs are published under the licenses of their authors, see the individual documents.

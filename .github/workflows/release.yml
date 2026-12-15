@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'New version, e.g. 1.6.0'
+        description: 'New version, e.g. 1.0.0'
         required: true
         type: string
 
@@ -26,7 +26,7 @@ jobs:
       - name: Check version
         run: |
           if ! printf '%s' "$VERSION" | grep -qxE '[0-9]+\.[0-9]+\.[0-9]+'; then
-            echo "::error::The version has to look like 1.6.0"
+            echo "::error::The version has to look like 1.0.0"
             exit 1
           fi
           if gh release view "v$VERSION" > /dev/null 2>&1; then
@@ -40,36 +40,33 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y httrack
-          pip install -r requirements.txt
-
-      - name: Sync wiki
-        run: ./sync.sh
+        run: pip install -r requirements.txt
 
       - name: Build docset
-        run: ./rebuild.py
-
-      - name: Pack docset
-        run: ./pack.sh
+        run: ./build.py
 
       - uses: actions/upload-artifact@v7
         with:
-          name: microformats2
+          name: Microformats2
           path: microformats2.tgz
 
       # Runs on other branches only build the docset.
       - name: Create release
-        if: github.ref == 'refs/heads/master'
+        if: github.ref_name == github.event.repository.default_branch
         run: gh release create "v$VERSION" microformats2.tgz --target "$GITHUB_SHA" --title "v$VERSION" --generate-notes
 
       # Last step, so that the feed never points to a missing release.
       - name: Update feed
-        if: github.ref == 'refs/heads/master'
+        if: github.ref_name == github.event.repository.default_branch
         run: |
-          sed -i -E "s#<version>[^<]*#<version>$VERSION#; s#download/v[^/]*/#download/v$VERSION/#" microformats2.xml
+          cat > microformats2.xml <<EOF
+          <entry>
+              <version>$VERSION</version>
+              <url>https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION/microformats2.tgz</url>
+          </entry>
+          EOF
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Update feed to $VERSION" microformats2.xml
+          git add microformats2.xml
+          git commit -m "Update feed to $VERSION"
           git push
