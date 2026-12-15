@@ -13,11 +13,17 @@ Install by opening Dash.app preferences, switch to `Downloads`, click `+`, and e
 
 ## Build
 
+The scripts need [HTTrack](https://www.httrack.com/) and Python 3 with the packages from `requirements.txt` (`$ pip install -r requirements.txt`).
+
 To rebuild or update this docset run the following commands in the following order:
 
-1. `$ sh sync.sh` to grab the newest version of the specs
-1. `$ python rebuild.py` to generate the docset from the grabbed sources
-1. `$ sh pack.sh` to build the tgz file for a new release
+1. `$ ./sync.sh` to mirror the newest version of the specs to `cache/site`
+1. `$ ./rebuild.py` to generate the docset from the mirrored pages
+1. `$ ./pack.sh` to build the tgz file for a new release
+
+## Release
+
+Run the "Release docset" workflow on the `master` branch and enter the new version. It builds the docset from the live wiki, creates the GitHub release and updates `microformats2.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
 
 ## Changelog
 

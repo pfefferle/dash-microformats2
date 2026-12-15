@@ -1,11 +1,28 @@
 #!/bin/sh
+#
+# Mirror the microformats2 wiki pages into cache/site.
+# rebuild.py generates the docset from there.
 
-httrack http://microformats.org/wiki/microformats2 \
-  -O Microformats2.docset/Contents/Resources/Documents,cache -I0 \
-  --display=2 --timeout=60 --retries=99 --sockets=7 \
+set -eu
+cd "$(dirname "$0")"
+
+WIKI=https://microformats.org/wiki
+
+# Always start from scratch, so that pages deleted from the wiki disappear.
+rm -rf cache/site cache/hts-cache cache/hts-log.txt
+
+httrack "$WIKI/microformats2" \
+  -O cache/site,cache -I0 \
+  --quiet --timeout=60 --retries=5 --sockets=4 \
   --connection-per-second=5 --max-rate=250000 \
   --keep-alive --depth=4 --mirror --robots=0 \
-  --user-agent '$(httrack --version); dash-microformats2 ()' \
-  "-*" "+http://microformats.org/wiki/h-*" "-http://microformats.org/wiki/h-*feedback*" "-http://microformats.org/wiki/h-*issues*" "-http://microformats.org/wiki/h-*brainstorming*" "-http://microformats.org/wiki/h-*draft*"  "-http://microformats.org/wiki/h-*-to-do*" \
-  "+http://microformats.org/wiki/skins/**.css" "+http://microformats.org/wiki/skins/**.gif" "+http://microformats.org/wiki/skins/**.png" \
-  "+http://microformats.org/wiki/microformats2-*"
+  --user-agent 'dash-microformats2 (httrack)' \
+  "-*" "+$WIKI/h-*" "-$WIKI/h-*feedback*" "-$WIKI/h-*issues*" "-$WIKI/h-*brainstorming*" "-$WIKI/h-*draft*" "-$WIKI/h-*-to-do*" \
+  "+$WIKI/microformats2-*" \
+  "+$WIKI/load.php*only=styles*"
+
+# httrack exits with 0 even if pages are missing.
+if grep 'Error:' cache/hts-log.txt; then
+  echo 'sync failed, see cache/hts-log.txt' >&2
+  exit 1
+fi
