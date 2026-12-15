@@ -1,118 +1,136 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
+"""Generate the docset from the wiki pages that sync.sh mirrored to cache/site."""
 
-import copy, os, re, sqlite3, string, urllib
-from bs4 import BeautifulSoup, NavigableString, Tag
+import os, re, shutil, sqlite3, sys
+from urllib.parse import quote, unquote
+from bs4 import BeautifulSoup
 
-DOCUMENTS_DIR = os.path.join('Microformats2.docset', 'Contents', 'Resources', 'Documents')
-MICROFORMATS_DIR = os.path.join('microformats.org/wiki')
+ROOT = os.path.dirname(os.path.abspath(__file__))
+WIKI = 'microformats.org/wiki'
+SOURCE_DIR = os.path.join(ROOT, 'cache', 'site', WIKI)
+RESOURCES_DIR = os.path.join(ROOT, 'Microformats2.docset', 'Contents', 'Resources')
+TARGET_DIR = os.path.join(RESOURCES_DIR, 'Documents', WIKI)
+INDEX = os.path.join(RESOURCES_DIR, 'docSet.dsidx')
 
-db = sqlite3.connect('Microformats2.docset/Contents/Resources/docSet.dsidx')
-cur = db.cursor()
+# Wiki navigation, which is useless offline. The page TOC moves to the sidebar of Dash.
+# The build fails if a required element is missing, because the wiki markup has changed then.
+REQUIRED_CHROME = ['#mw-navigation', '#footer']
+OPTIONAL_CHROME = ['#toc', '#mw-page-base', '#mw-head-base', '#siteNotice', '#jump-to-nav', '.mw-jump-link', 'script', 'style']
 
-try: cur.execute('DROP TABLE searchIndex;')
-except: pass
-cur.execute('CREATE TABLE searchIndex(id INTEGER PRIMARY KEY, name TEXT, type TEXT, path TEXT);')
-cur.execute('CREATE UNIQUE INDEX anchor ON searchIndex (name, type, path);')
+DASH_STYLE = '.mw-body { margin: 0; border: 0; }'
 
-# build search index and tables of contents
-for filename in os.listdir(os.path.join(DOCUMENTS_DIR, MICROFORMATS_DIR)):
-    path = os.path.join(DOCUMENTS_DIR, MICROFORMATS_DIR, filename)
-    if os.path.isdir(path):
-        # skip directories
-        continue
 
-    page = open(os.path.join(DOCUMENTS_DIR, MICROFORMATS_DIR, filename)).read()
+def add_anchor(soup, tag, type, name):
+    """Add an entry to the table of contents of Dash and return its anchor."""
+    anchor = '//apple_ref/cpp/%s/%s' % (type, quote(name, ''))
+    tag.insert(0, soup.new_tag('a', attrs={'name': anchor, 'class': 'dashAnchor'}))
+    return anchor
 
-    soup = BeautifulSoup(page, 'html5lib')
 
-    # add each Microformat2 guide
-    title = soup.find('h1', { 'class' : 'entry-title' } ).text.strip()
+def convert(filename):
+    """Convert one page and return its HTML and its search index entries."""
+    with open(os.path.join(SOURCE_DIR, filename), encoding='utf-8') as fp:
+        soup = BeautifulSoup(fp, 'html5lib')
 
-    if len(title) > 0:
-        path = os.path.join(MICROFORMATS_DIR, filename)
-        if (re.search('^h-.*', title)) :
-            type = 'Object'
+    heading = soup.find(id='firstHeading')
+    title = heading.text.strip() if heading else ''
+    if not title:
+        raise ValueError('no title found')
+
+    path = WIKI + '/' + filename
+    is_object = title.startswith('h-')
+    entries = [(title, 'Object' if is_object else 'Guide', path)]
+
+    toc = {unquote(a['href'][1:]) for a in soup.select('#toc a[href^="#"]')}
+
+    for selector in REQUIRED_CHROME:
+        if not soup.select_one(selector):
+            raise ValueError('%s not found' % selector)
+    for tag in soup.select(', '.join(REQUIRED_CHROME + OPTIONAL_CHROME)):
+        tag.extract()
+
+    # only keep the mirrored stylesheet
+    stylesheets = 0
+    for link in soup.find_all('link'):
+        href = link.get('href', '').split('?')[0]
+        if 'stylesheet' in link.get('rel', []) and os.path.isfile(os.path.join(SOURCE_DIR, href)):
+            link['href'] = href
+            stylesheets += 1
         else:
-            type = 'Guide'
-        cur.execute('INSERT OR IGNORE INTO searchIndex(name, type, path) VALUES (?,?,?)', (title, type, path))
-        print 'title: %s, type: %s, path: %s' % (title, type, path)
-
-    # strip unecessary HTML like sidebar, header and footer
-    sidebar = soup.find(id='sidebar')
-    if (sidebar):
-        sidebar.extract()
-
-    toc = soup.find(id='toc')
-    if (toc):
-        toc.extract()
-
-    header = soup.find(class_='header')
-    if (header):
-        header.extract()
-
-    contentControls = soup.find(id='content-controls')
-    if (contentControls):
-        contentControls.extract()
-
-    lastModified = soup.find(class_='last-modified')
-    if (lastModified):
-        lastModified.extract()
-
-    # markup sections by adding dash <a> tags for each header in the file
-    for link in soup.find_all("link"):
-        test = re.compile("^https?://.*", re.IGNORECASE)
-
-        if "href" in link.attrs and test.match(link["href"].strip()):
             link.extract()
+    if not stylesheets:
+        raise ValueError('no local stylesheet found')
 
-    [t.extract() for t in soup('script')]
-    [t.extract() for t in soup('style')]
+    style = soup.new_tag('style', id='dash-style')
+    style.append(DASH_STYLE)
+    soup.head.append(style)
 
-    dashStyle = soup.find(id='dash-style')
-
-    if not (dashStyle):
-        style = soup.new_tag('style', type='text/css', id='dash-style')
-        style.append('.content { width: 100%; }');
-        soup.head.append(style)
-
-    # markup sections by adding dash <a> tags for each header in the file
+    # sections
+    sections = set()
     for tag in soup.find_all(class_='mw-headline'):
-        dashAnchor = tag.find('a', class_='dashAnchor')
-        if dashAnchor:
-            continue
+        sections.add(tag.get('id'))
+        add_anchor(soup, tag, 'Section', tag.text.strip())
+    if toc - sections:
+        raise ValueError('sections missing: %s' % ', '.join(sorted(toc - sections)))
 
-        text = tag.text.strip()
-
-        #print 'adding toc tag for section: %s' % text
-        name = '//apple_ref/cpp/Section/' + urllib.quote(text, '')
-        dashAnchor = BeautifulSoup('<a name="%s" class="dashAnchor"></a>' % name, 'html5lib').a
-        tag.insert(0, dashAnchor)
-
-    # markup properties and objects by adding dash <a> tags for each header in the file
+    # properties and objects, each one only at its first mention
+    seen = set()
     for code in soup.find_all('code'):
-
-        dashAnchor = code.find('a', class_='dashAnchor')
-        if dashAnchor:
+        match = re.match(r'(?:(h)|p|e|dt|u)-[a-z][a-z0-9-]*', code.text.strip())
+        if not match or match.group() in seen:
             continue
+        name = match.group()
+        seen.add(name)
+        type = 'Object' if match.group(1) else 'Property'
+        anchor = add_anchor(soup, code, type, name)
+        if is_object and type == 'Property':
+            entries.append((name, type, path + '#' + anchor))
 
-        text = code.text.strip()
+    return str(soup), entries
 
-        if (re.search('^(p|e|dt|u)-[a-z]+', text)) :
 
-            #print 'adding toc tag for section: %s' % text
-            name = '//apple_ref/cpp/Property/' + urllib.quote(text, '')
-            dashAnchor = BeautifulSoup('<a name="%s" class="dashAnchor"></a>' % name, 'html5lib').a
-            code.insert(0, dashAnchor)
+def main():
+    files = sorted(os.listdir(SOURCE_DIR)) if os.path.isdir(SOURCE_DIR) else []
+    names = [name for name in files if name.endswith('.html')]
+    if not names:
+        sys.exit('no pages found, run sync.sh first')
 
-        if (re.search('^h-[a-z]+', text)) :
+    # convert everything first, so that a failure leaves the docset untouched
+    pages, entries, errors = {}, [], []
+    for name in names:
+        try:
+            pages[name], found = convert(name)
+            entries += found
+        except ValueError as error:
+            errors.append('%s: %s' % (name, error))
+    if errors:
+        sys.exit('\n'.join(errors))
 
-            #print 'adding toc tag for section: %s' % text
-            name = '//apple_ref/cpp/Object/' + urllib.quote(text, '')
-            dashAnchor = BeautifulSoup('<a name="%s" class="dashAnchor"></a>' % name, 'html5lib').a
-            code.insert(0, dashAnchor)
+    shutil.rmtree(TARGET_DIR, ignore_errors=True)
+    os.makedirs(TARGET_DIR)
+    for name, html in pages.items():
+        with open(os.path.join(TARGET_DIR, name), 'w', encoding='utf-8') as fp:
+            fp.write(html)
+    for name in files:
+        if name.endswith('.css'):
+            with open(os.path.join(SOURCE_DIR, name), encoding='utf-8') as fp:
+                css = fp.read()
+            # no remote images, the docset has to work offline
+            css = re.sub(r'url\(\s*["\']?(?:https?:)?//[^)]*\)', 'none', css)
+            with open(os.path.join(TARGET_DIR, name), 'w', encoding='utf-8') as fp:
+                fp.write(css)
 
-    fp = open(os.path.join(DOCUMENTS_DIR, MICROFORMATS_DIR, filename), 'w')
-    fp.write(str(soup))
-    fp.close()
-db.commit()
-db.close()
+    if os.path.exists(INDEX):
+        os.remove(INDEX)
+    db = sqlite3.connect(INDEX)
+    db.execute('CREATE TABLE searchIndex(id INTEGER PRIMARY KEY, name TEXT, type TEXT, path TEXT);')
+    db.execute('CREATE UNIQUE INDEX anchor ON searchIndex (name, type, path);')
+    db.executemany('INSERT INTO searchIndex(name, type, path) VALUES (?,?,?)', entries)
+    db.commit()
+    db.close()
+
+    print('%d pages, %d index entries' % (len(pages), len(entries)))
+
+
+if __name__ == '__main__':
+    main()

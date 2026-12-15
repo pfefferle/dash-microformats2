@@ -1,72 +1,61 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml"><!-- Mirrored from microformats.org/wiki/microformats2-parsing-faq by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 10 Sep 2018 13:59:31 GMT --><!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
+<!DOCTYPE html>
+<html class="client-nojs" dir="ltr" lang="en"><!-- Mirrored from https://microformats.org/wiki/microformats2-parsing-faq by HTTrack Website Copier/3.x [XR&CO], Tue, 15 Dec 2026 07:51:07 GMT --><!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
 
-	<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta charset="utf-8"/>
+<title>microformats2-parsing-faq - Microformats Wiki</title>
+
+
+<link href="load5c90.css" rel="stylesheet"/>
+
+<meta content="MediaWiki 1.38.4" name="generator"/>
+<meta content="telephone=no" name="format-detection"/>
+
+
+
+
+<style id="dash-style">.mw-body { margin: 0; border: 0; }</style></head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-microformats2-parsing-faq rootpage-microformats2-parsing-faq skin-vector action-view skin-vector-legacy">
+
+<div class="mw-body" id="content" role="main">
+	<a id="top"></a>
 	
-	<meta content="MediaWiki 1.13.2" name="generator"/>
-		<meta content="microformats2-parsing-faq,HTML5,h-adr,h-card,h-entry,h-event,h-geo,h-product,h-recipe,h-resume,h-review" name="keywords"/>
+	<div class="mw-indicators">
+	</div>
+	<h1 class="firstHeading mw-first-heading" id="firstHeading">microformats2-parsing-faq</h1>
+	<div class="vector-body" id="bodyContent">
+		<div class="noprint" id="siteSub">From Microformats Wiki</div>
+		<div id="contentSub"></div>
+		<div id="contentSub2"></div>
 		
 		
 		
 		
-	<link href="skins/common/shared.css" rel="stylesheet" type="text/css"/>		
-	<link href="skins/Microformats/microformats.css" rel="stylesheet" type="text/css"/>
-
-	
-
-
-    
-    		
-        
-        	
-	<title>microformats2-parsing-faq · Microformats Wiki</title>
-	
-<style id="dash-style" type="text/css">.content { width: 100%; }</style></head>
-	<!-- TODO: Template-dervied body class: spec and draft -->
-<body class="page-microformats2-parsing-faq ">
-    
-    
-
-    <div class="content hentry">
-    
-	
-
-	    <h1 class="entry-title">microformats2-parsing-faq</h1>
-
-		<p class="sub-title"></p>
-
-								    <!-- TODO: Jump nav -->
-		    <div id="jump-to-nav">Jump to:		        <a href="#sidebar">navigation</a>, 
-		        <a href="#search">search</a>
-		    </div>
-		        
-        <div class="entry-content">
-		<p><br/>
+		<div class="mw-body-content mw-content-ltr" dir="ltr" id="mw-content-text" lang="en"><div class="mw-parser-output"><p><br/>
 This page documents answers to frequently (or expected to be) asked questions about <a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a>.
 </p><p>For questions about <a href="microformats2.html" title="microformats2">microformats2</a> in general, see <a href="microformats2-faq.html" title="microformats2-faq">microformats2-faq</a>.
 </p>
 
-<a name="questions"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/questions"></a> questions </span></h2>
-<a name="which_backcompat_root_classes"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/which%20backcompat%20root%20classes"></a> which backcompat root classes </span></h3>
+
+<h2><span class="mw-headline" id="questions"><a class="dashAnchor" name="//apple_ref/cpp/Section/questions"></a>questions</span></h2>
+<h3><span class="mw-headline" id="which_backcompat_root_classes"><a class="dashAnchor" name="//apple_ref/cpp/Section/which%20backcompat%20root%20classes"></a>which backcompat root classes</span></h3>
 <p>Q: Which backcompat root classes should a <a href="microformats2.html" title="microformats2">microformats2</a> parser support?
 </p><p>A: The microformats2 specification lists <a href="microformats2.html#v2_vocabularies" title="microformats2">which microformats2 vocabularies are ready for use</a>, and each of those lists their classic microformat (if any) that has sufficiently broad use and support to be included in the set of backcompat root classes that a <a href="microformats2.html" title="microformats2">microformats2</a> parser should support. Here they are in a list: (each is linked to the backcompat parsing section in its respective microformats2 vocabulary specification)
 </p>
-<ul><li> <a href="h-adr.html#Backward_Compatibility" title="h-adr">adr</a>
-</li><li> <a href="h-geo.html#Backward_Compatibility" title="h-geo">geo</a>
-</li><li> <a href="h-entry.html#Backward_Compatibility" title="h-entry">hentry</a>
-</li><li> <a href="h-product.html#Backward_Compatibility" title="h-product">hproduct</a>
-</li><li> <a href="h-recipe.html#Backward_Compatibility" title="h-recipe">hrecipe</a>
-</li><li> <a href="h-resume.html#Backward_Compatibility" title="h-resume">hresume</a>
-</li><li> <a href="h-review.html#Backward_Compatibility" title="h-review">hreview</a>
-</li><li> <a href="h-review-aggregate.html#Backward_Compatibility" title="h-review-aggregate">hreview-aggregate</a>
-</li><li> <a href="h-card.html#Backward_Compatibility" title="h-card">vcard</a>
-</li><li> <a href="h-event.html#Backward_Compatibility" title="h-event">vevent</a>
-</li></ul>
-<a name="normalizing_u-.2A_property_values"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/normalizing%20u-%2A%20property%20values"></a> normalizing u-* property values </span></h3>
-<p>Q: In the <a href="microformats2-parsing.html#parsing_a_u-_property" title="microformats2-parsing">Parsing u-* section</a>, shouldn't item 5 (if there is a gotten value…) be at the end of the section? Shouldn't normalizing apply wherever the value comes from? (question from IRC, 2012-296).
-</p><p>A: Normalizing u-* property values occurs exactly where necessary and no more. In particular, normalizing only when present in URL attributes follows the semantics of those attributes (normalization to absolute URLs) per the <a class="mw-redirect" href="http://microformats.org/wiki/HTML5" title="HTML5">HTML5</a> specification, whereas when the value is present in a title attribute or in text, the expectation, in both normal usage and in the browser, is that such values are displayed and used as is without any normalization.
+<ul><li><a href="h-adr.html#Backward_Compatibility" title="h-adr">adr</a></li>
+<li><a href="h-geo.html#Backward_Compatibility" title="h-geo">geo</a></li>
+<li><a href="h-entry.html#Backward_Compatibility" title="h-entry">hentry</a></li>
+<li><a href="h-product.html#Backward_Compatibility" title="h-product">hproduct</a></li>
+<li><a href="h-recipe.html#Backward_Compatibility" title="h-recipe">hrecipe</a></li>
+<li><a href="h-resume.html#Backward_Compatibility" title="h-resume">hresume</a></li>
+<li><a href="h-review.html#Backward_Compatibility" title="h-review">hreview</a></li>
+<li><a href="h-review-aggregate.html#Backward_Compatibility" title="h-review-aggregate">hreview-aggregate</a></li>
+<li><a href="h-card.html#Backward_Compatibility" title="h-card">vcard</a></li>
+<li><a href="h-event.html#Backward_Compatibility" title="h-event">vevent</a></li></ul>
+<h3><span id="normalizing_u-.2A_property_values"></span><span class="mw-headline" id="normalizing_u-*_property_values"><a class="dashAnchor" name="//apple_ref/cpp/Section/normalizing%20u-%2A%20property%20values"></a>normalizing u-* property values</span></h3>
+<p>This question is historical.
+</p><p>Originally relative URL resolution occurred part way through parsing for a u-* property value (this FAQ asked why), however <a class="external free" href="https://github.com/microformats/microformats2-parsing/issues/10" rel="nofollow">https://github.com/microformats/microformats2-parsing/issues/10</a> the spec was updated to always do relative URL resolution for u-* property values.
 </p>
-<a name="checking_for_explicit_properties_before_implying"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/checking%20for%20explicit%20properties%20before%20implying"></a> checking for explicit properties before implying </span></h3>
+<h3><span class="mw-headline" id="checking_for_explicit_properties_before_implying"><a class="dashAnchor" name="//apple_ref/cpp/Section/checking%20for%20explicit%20properties%20before%20implying"></a>checking for explicit properties before implying</span></h3>
 <p>Q: When checking for whether or not to look for implied properties, should the parser look for an explicit "p-name" in particular or "*-name" in the list of parsed property names?
 </p><p>A: Before implying a "name" property, look for the unprefixed property, e.g. "name", not "p-name" nor "*-name".
 </p><p>In the JSON set of parsed property names, there are no prefixes (e.g. see the "Parsed JSON" examples in <a href="microformats2.html" title="microformats2">microformats2</a>).
@@ -74,65 +63,58 @@ This page documents answers to frequently (or expected to be) asked questions ab
 </p><p>Parsing for implied properties specifically refers to "name", "photo", and "url": <a href="microformats2-parsing.html#parsing_for_implied_properties" title="microformats2-parsing">parsing for implied properties</a> - all unprefixed versions of the property names.
 </p><p>The p- u- dt- e- prefixes are basically parse-time directives that are dropped once parsing is done and you collect the properties/values into your JSON parse tree.
 </p>
-<a name="empty_property_values"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/empty%20property%20values"></a> empty property values </span></h3>
+<h3><span class="mw-headline" id="empty_property_values"><a class="dashAnchor" name="//apple_ref/cpp/Section/empty%20property%20values"></a>empty property values</span></h3>
 <p>Q: <a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a> lists many selectors of the form "abbr.p-x[title]".  Is this intended to also match attributes with empty values?
 </p><p>A: Yes, the assumption is that the inclusion of an empty attribute value was a deliberate action by the author.
 </p><p><br/>
 </p>
-<a name="add_another_question_topic_here"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/add%20another%20question%20topic%20here"></a> add another question topic here </span></h3>
+<h3><span class="mw-headline" id="add_another_question_topic_here"><a class="dashAnchor" name="//apple_ref/cpp/Section/add%20another%20question%20topic%20here"></a>add another question topic here</span></h3>
 <p>Q: What's the question?
 </p><p>A: We have an answer.
 </p>
-<a name="see_also"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/see%20also"></a> see also </span></h2>
-<ul><li> <a href="microformats2.html" title="microformats2">microformats2</a>
-</li><li> <a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a>
-</li><li> <a href="microformats2-parsing-brainstorming.html" title="microformats2-parsing-brainstorming">microformats2-parsing-brainstorming</a>
-</li><li> <a href="microformats2-faq.html" title="microformats2-faq">microformats2-faq</a>
-</li></ul>
-
+<h2><span class="mw-headline" id="see_also"><a class="dashAnchor" name="//apple_ref/cpp/Section/see%20also"></a>see also</span></h2>
+<ul><li><a href="microformats2.html" title="microformats2">microformats2</a></li>
+<li><a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a></li>
+<li><a href="microformats2-parsing-brainstorming.html" title="microformats2-parsing-brainstorming">microformats2-parsing-brainstorming</a></li>
+<li><a href="microformats2-faq.html" title="microformats2-faq">microformats2-faq</a></li></ul>
 <!-- 
 NewPP limit report
-Preprocessor node count: 11/1000000
-Post-expand include size: 0/2097152 bytes
+Cached time: 20261106181129
+Cache expiry: 86400
+Reduced expiry: false
+Complications: []
+CPU time usage: 0.008 seconds
+Real time usage: 0.008 seconds
+Preprocessor visited node count: 43/1000000
+Post‐expand include size: 0/2097152 bytes
 Template argument size: 0/2097152 bytes
+Highest expansion depth: 2/100
 Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/5000000 bytes
 -->
-<div class="printfooter">
-Retrieved from "<a href="microformats2-parsing-faq.html">http://microformats.org/wiki/microformats2-parsing-faq</a>"</div>
-		</div>	
-		
-				
-                    
-        
-        
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%    0.000      1 -total
+-->
 
+<!-- Saved in parser cache with key wiki:pcache:idhash:8467-0!canonical and timestamp 20261106181129 and revision id 69983. Serialized with JSON.
+ -->
+</div>
+<div class="printfooter">Retrieved from "<a dir="ltr" href="http://microformats.org/wiki/index.php?title=microformats2-parsing-faq&amp;oldid=69983">http://microformats.org/wiki/index.php?title=microformats2-parsing-faq&amp;oldid=69983</a>"</div></div>
+		<div class="catlinks catlinks-allhidden" data-mw="interface" id="catlinks"></div>
 	</div>
-	
-<!-- end of the sidebar -->
-
-<div id="footer">
-
-
-    <address class="vcard">
-        The content of this wiki is the combined effort of the
-        <a class="fn org url" href="http://microformats.org/">
-            microformats community
-        </a>.
-    </address>
-
-	<ul>
-    				<li id="about"><a href="http://microformats.org/wiki/Microformats_Wiki:About" title="Microformats Wiki:About">About Microformats Wiki</a></li>
-				<li id="disclaimer"><a href="http://microformats.org/wiki/Microformats_Wiki:General_disclaimer" title="Microformats Wiki:General disclaimer">Disclaimers</a></li>
-        <li>Powered by <a href="http://mediawiki.org/">MediaWiki</a> | <a href="http://mediatemple.net/">(mt) media temple</a></li>
-	</ul>
 </div>
 
-		
-<!-- Served in 0.211 secs. -->
 
 
 
 
 
 
-</body><!-- Mirrored from microformats.org/wiki/microformats2-parsing-faq by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 10 Sep 2018 13:59:31 GMT --></html>
+
+
+
+
+
+</body><!-- Cached/compressed 20261106181129 --><!-- Mirrored from https://microformats.org/wiki/microformats2-parsing-faq by HTTrack Website Copier/3.x [XR&CO], Tue, 15 Dec 2026 07:51:07 GMT --></html>
