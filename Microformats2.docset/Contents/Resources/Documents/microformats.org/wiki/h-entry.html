@@ -1,460 +1,431 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml"><!-- Mirrored from microformats.org/wiki/h-entry by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 10 Sep 2018 13:59:29 GMT --><!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
+<!DOCTYPE html>
+<html class="client-nojs" dir="ltr" lang="en"><!-- Mirrored from https://microformats.org/wiki/h-entry by HTTrack Website Copier/3.x [XR&CO], Tue, 15 Dec 2026 07:51:06 GMT --><!-- Added by HTTrack --><head><meta content="text/html;charset=utf-8" http-equiv="content-type"/><!-- /Added by HTTrack -->
 
-	<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta charset="utf-8"/>
+<title>h-entry - Microformats Wiki</title>
+
+
+<link href="loadd8f6.css" rel="stylesheet"/>
+
+<meta content="MediaWiki 1.38.4" name="generator"/>
+<meta content="telephone=no" name="format-detection"/>
+
+
+
+
+<style id="dash-style">.mw-body { margin: 0; border: 0; }</style></head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-h-entry rootpage-h-entry skin-vector action-view skin-vector-legacy">
+
+<div class="mw-body" id="content" role="main">
+	<a id="top"></a>
 	
-	<meta content="MediaWiki 1.13.2" name="generator"/>
-		<meta content="h-entry,Atom,HTML5,IRC,comment-brainstorming,h-adr,h-card,h-cite,h-entry-issues,h-event,h-feed" name="keywords"/>
+	<div class="mw-indicators">
+	</div>
+	<h1 class="firstHeading mw-first-heading" id="firstHeading">h-entry</h1>
+	<div class="vector-body" id="bodyContent">
+		<div class="noprint" id="siteSub">From Microformats Wiki</div>
+		<div id="contentSub"></div>
+		<div id="contentSub2"></div>
 		
 		
 		
 		
-	<link href="skins/common/shared.css" rel="stylesheet" type="text/css"/>		
-	<link href="skins/Microformats/microformats.css" rel="stylesheet" type="text/css"/>
-
-	
-
-
-    
-    		
-
-
-        
-        	
-	<title>h-entry · Microformats Wiki</title>
-	
-<style id="dash-style" type="text/css">.content { width: 100%; }</style></head>
-	<!-- TODO: Template-dervied body class: spec and draft -->
-<body class="page-h-entry specification">
-    
-    
-
-    <div class="content hentry">
-    
-	
-
-	    <h1 class="entry-title">h-entry</h1>
-
-		<p class="sub-title"></p>
-
-								    <!-- TODO: Jump nav -->
-		    <div id="jump-to-nav">Jump to:		        <a href="#sidebar">navigation</a>, 
-		        <a href="#search">search</a>
-		    </div>
-		        
-        <div class="entry-content">
-		<p><dfn style="font-style:normal;font-weight:bold">h-entry</dfn> is a simple, open format for episodic or datestamped content on the web. h-entry is often used with content intended to be syndicated, e.g. blog posts. h-entry is one of several open <a href="http://microformats.org/wiki/microformats" title="microformats">microformat</a> standards suitable for embedding data in HTML.
-</p><p>h-entry is the <a href="microformats2.html" title="microformats2">microformats2</a> update to <a class="mw-redirect" href="http://microformats.org/wiki/hAtom" title="hAtom">hAtom</a>, in particular its "hentry" root class which itself was based on <a class="mw-redirect" href="http://microformats.org/wiki/Atom" title="Atom">Atom</a>'s "entry" element. For an update to "hfeed" see <a href="h-feed.html" title="h-feed">h-feed</a>.
+		<div class="mw-body-content mw-content-ltr" dir="ltr" id="mw-content-text" lang="en"><div class="mw-parser-output"><p><dfn style="font-style:normal;font-weight:bold">h-entry</dfn> is a simple, open format for content on the web. h-entry is often used with content intended to be syndicated, e.g. blog posts. h-entry is one of several open <a href="https://microformats.org/wiki/microformats" title="microformats">microformat</a> standards suitable for embedding data in HTML.
+</p><p>h-entry is the <a href="microformats2.html" title="microformats2">microformats2</a> update to <a class="mw-redirect" href="https://microformats.org/wiki/hAtom" title="hAtom">hAtom</a>, in particular its "hentry" root class which itself was based on <a class="mw-redirect" href="https://microformats.org/wiki/Atom" title="Atom">Atom</a>'s "entry" element. For an update to "hfeed" see <a href="h-feed.html" title="h-feed">h-feed</a>.
 </p>
-<dl><dt><span id="Status">Status</span>
-</dt><dd>This is a <b>Living Specification</b> yet mature enough to encourage additional implementations and <a href="http://microformats.org/wiki/h-entry-issues" title="h-entry-issues">feedback</a>. This specification has portions that are stable, draft, and proposed. Features are stable unless explicitly labeled draft or proposed, or in draft or proposed sections. Draft and proposed features are likely to change substantively. While substantive changes to stable features are unexpected, it is a living specification subject to substantive change by issues and errata filed in response to implementation experience, requiring consensus among participating implementers as part of an explicit <a href="#change_control" title="">change control</a> process. 
-</dd><dt>Participate
-</dt><dd><a class="external text" href="https://github.com/microformats/h-entry/issues" rel="nofollow" title="https://github.com/microformats/h-entry/issues">Open Issues</a>
-</dd><dd><a href="http://microformats.org/wiki/h-entry-issues" title="h-entry-issues">Resolved issues before 2012-246</a>
-</dd><dd><a class="mw-redirect" href="http://microformats.org/wiki/IRC" title="IRC">IRC</a>: <a class="external text" href="irc://irc.freenode.net/microformats" rel="nofollow" title="irc://irc.freenode.net/microformats">#microformats on Freenode</a>
-</dd></dl>
+<dl><dt><span id="status">Status</span></dt>
+<dd>This is a <b>Living Specification</b> yet mature enough to encourage additional implementations and <a href="https://microformats.org/wiki/h-entry-issues" title="h-entry-issues">feedback</a>. This specification has portions that are stable, draft, and proposed. Features are stable unless explicitly labeled draft or proposed, or in draft or proposed sections. Draft and proposed features are likely to change substantively. While substantive changes to stable features are unexpected, it is a living specification subject to substantive change by issues and errata filed in response to implementation experience, requiring consensus among participating implementers as part of an explicit <a href="#change_control">change control</a> process.</dd>
+<dt><span id="participate">Participate</span></dt>
+<dd><a class="external text" href="https://github.com/microformats/h-entry/issues" rel="nofollow">Open Issues</a></dd>
+<dd><a href="https://microformats.org/wiki/h-entry-issues" title="h-entry-issues">Resolved issues before 2012-246</a></dd>
+<dd><a class="mw-redirect" href="https://microformats.org/wiki/IRC" title="IRC">IRC</a></dd>
+<dd>Advance the spec by following explicit <a href="#change_control">change control</a> process</dd></dl>
 <div class="p-author h-card vcard">
-<dl><dt><span class="p-role role">Editor</span>
-</dt><dd><span class="p-name fn"><a href="http://microformats.org/wiki/User:Tantek" title="User:Tantek">Tantek Çelik</a></span>
-</dd></dl>
+<dl><dt><span class="p-role role">Editor</span></dt>
+<dd><span class="p-name fn"><a href="https://microformats.org/wiki/User:Tantek" title="User:Tantek">Tantek Çelik</a></span></dd></dl>
 </div>
-<dl><dt>License
-</dt><dd> <small>Per <a class="external text" href="http://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow" title="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, to the extent possible under law, the editors have waived all copyright and related or neighboring rights to this work. In addition, as of 2018-09-10, the editors have made this specification available under the <a class="external text" href="http://www.openwebfoundation.org/legal/the-owf-1-0-agreements/owfa-1-0" rel="nofollow" title="http://www.openwebfoundation.org/legal/the-owf-1-0-agreements/owfa-1-0">Open Web Foundation Agreement Version 1.0</a>.</small>
-</dd></dl>
-
-<p><br/>
-</p>
-<a name="Example"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Example"></a> Example </span></h2>
+<dl><dt>License</dt>
+<dd><small>Per <a class="external text" href="http://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow">CC0</a>, to the extent possible under law, the editors have waived all copyright and related or neighboring rights to this work. In addition, as of 2026-11-06, the editors have made this specification available under the <a class="external text" href="https://www.openwebfoundation.org/the-agreements/the-owf-1-0-agreements-granted-claims/owfa-1-0" rel="nofollow">Open Web Foundation Agreement Version 1.0</a>.</small></dd></dl>
+<span style="float:right">
+</span>
+<h2><span class="mw-headline" id="Example"><a class="dashAnchor" name="//apple_ref/cpp/Section/Example"></a>Example</span></h2>
 <p>Here is a simple blog post example:
 </p>
-<div dir="ltr" style="text-align: left;"><pre class="source-html4strict"><span class="sc2">&lt;article <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"h-entry"</span><span class="kw2">&gt;</span></span>
-  <span class="sc2"><span class="kw2">&lt;h1</span> <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"p-name"</span><span class="kw2">&gt;</span></span>Microformats are amazing<span class="sc2"><span class="kw2">&lt;/h1&gt;</span></span>
-  <span class="sc2"><span class="kw2">&lt;p&gt;</span></span>Published by <span class="sc2"><span class="kw2">&lt;a</span> <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"p-author h-card"</span> <span class="kw3">href</span><span class="sy0">=</span><span class="st0">"http://example.com"</span><span class="kw2">&gt;</span></span>W. Developer<span class="sc2"><span class="kw2">&lt;/a&gt;</span></span>
-     on <span class="sc2">&lt;time <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"dt-published"</span> <span class="kw3">datetime</span><span class="sy0">=</span><span class="st0">"2013-06-13 12:00:00"</span><span class="kw2">&gt;</span></span>13<span class="sc2"><span class="kw2">&lt;sup&gt;</span></span>th<span class="sc2"><span class="kw2">&lt;/sup&gt;</span></span> June 2013<span class="sc2"><span class="kw2">&lt;</span><span class="sy0">/</span>time&gt;</span><span class="sc2"><span class="kw2">&lt;/p&gt;</span></span>
- 
-  <span class="sc2"><span class="kw2">&lt;p</span> <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"p-summary"</span><span class="kw2">&gt;</span></span>In which I extoll the virtues of using microformats.<span class="sc2"><span class="kw2">&lt;/p&gt;</span></span>
- 
-  <span class="sc2"><span class="kw2">&lt;div</span> <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"e-content"</span><span class="kw2">&gt;</span></span>
-    <span class="sc2"><span class="kw2">&lt;p&gt;</span></span>Blah blah blah<span class="sc2"><span class="kw2">&lt;/p&gt;</span></span>
-  <span class="sc2"><span class="kw2">&lt;/div&gt;</span></span>
-<span class="sc2"><span class="kw2">&lt;</span><span class="sy0">/</span>article&gt;</span></pre></div>
+<div class="mw-highlight mw-highlight-lang-html mw-content-ltr" dir="ltr"><pre><span></span><span class="p">&lt;</span><span class="nt">article</span> <span class="na">class</span><span class="o">=</span><span class="s">"h-entry"</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">h1</span> <span class="na">class</span><span class="o">=</span><span class="s">"p-name"</span><span class="p">&gt;</span>Microformats are amazing<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Published by <span class="p">&lt;</span><span class="nt">a</span> <span class="na">class</span><span class="o">=</span><span class="s">"p-author h-card"</span> <span class="na">href</span><span class="o">=</span><span class="s">"http://example.com"</span><span class="p">&gt;</span>W. Developer<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
+     on <span class="p">&lt;</span><span class="nt">time</span> <span class="na">class</span><span class="o">=</span><span class="s">"dt-published"</span> <span class="na">datetime</span><span class="o">=</span><span class="s">"2013-06-13 12:00:00"</span><span class="p">&gt;</span>13<span class="p">&lt;</span><span class="nt">sup</span><span class="p">&gt;</span>th<span class="p">&lt;/</span><span class="nt">sup</span><span class="p">&gt;</span> June 2013<span class="p">&lt;/</span><span class="nt">time</span><span class="p">&gt;&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+  
+  <span class="p">&lt;</span><span class="nt">p</span> <span class="na">class</span><span class="o">=</span><span class="s">"p-summary"</span><span class="p">&gt;</span>In which I extoll the virtues of using microformats.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+  
+  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"e-content"</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Blah blah blah<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">article</span><span class="p">&gt;</span>
+</pre></div>
 <p>Parsed JSON:
 </p>
-<div dir="ltr" style="text-align: left;"><pre class="source-javascript"><span class="br0">{</span>
-  <span class="st0">"items"</span><span class="sy0">:</span> <span class="br0">[</span>
-    <span class="br0">{</span>
-      <span class="st0">"type"</span><span class="sy0">:</span> <span class="br0">[</span>
-        <span class="st0">"h-entry"</span>
-      <span class="br0">]</span><span class="sy0">,</span>
-      <span class="st0">"properties"</span><span class="sy0">:</span> <span class="br0">{</span>
-        <span class="st0">"name"</span><span class="sy0">:</span> <span class="br0">[</span>
-          <span class="st0">"Microformats are amazing"</span>
-        <span class="br0">]</span><span class="sy0">,</span>
-        <span class="st0">"author"</span><span class="sy0">:</span> <span class="br0">[</span>
-          <span class="br0">{</span>
-            <span class="st0">"value"</span><span class="sy0">:</span> <span class="st0">"W. Developer"</span><span class="sy0">,</span>
-            <span class="st0">"type"</span><span class="sy0">:</span> <span class="br0">[</span>
-              <span class="st0">"h-card"</span>
-            <span class="br0">]</span><span class="sy0">,</span>
-            <span class="st0">"properties"</span><span class="sy0">:</span> <span class="br0">{</span>
-              <span class="st0">"name"</span><span class="sy0">:</span> <span class="br0">[</span>
-                <span class="st0">"W. Developer"</span>
-              <span class="br0">]</span><span class="sy0">,</span>
-              <span class="st0">"url"</span><span class="sy0">:</span> <span class="br0">[</span>
-                <span class="st0">"http://example.com"</span>
-              <span class="br0">]</span>
-            <span class="br0">}</span>
-          <span class="br0">}</span>
-        <span class="br0">]</span><span class="sy0">,</span>
-        <span class="st0">"published"</span><span class="sy0">:</span> <span class="br0">[</span>
-          <span class="st0">"2013-06-13 12:00:00"</span>
-        <span class="br0">]</span><span class="sy0">,</span>
-        <span class="st0">"summary"</span><span class="sy0">:</span> <span class="br0">[</span>
-          <span class="st0">"In which I extoll the virtues of using microformats."</span>
-        <span class="br0">]</span><span class="sy0">,</span>
-        <span class="st0">"content"</span><span class="sy0">:</span> <span class="br0">[</span>
-          <span class="br0">{</span>
-            <span class="st0">"value"</span><span class="sy0">:</span> <span class="st0">"Blah blah blah"</span><span class="sy0">,</span>
-            <span class="st0">"html"</span><span class="sy0">:</span> <span class="st0">"&lt;p&gt;Blah blah blah&lt;/p&gt;"</span>
-          <span class="br0">}</span>
-        <span class="br0">]</span>
-      <span class="br0">}</span>
-    <span class="br0">}</span>
-  <span class="br0">]</span>
-<span class="br0">}</span></pre></div>
-<a name="Get_started"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Get%20started"></a> Get started </span></h2>
+<div class="mw-highlight mw-highlight-lang-json mw-content-ltr" dir="ltr"><pre><span></span><span class="p">{</span><span class="w"></span>
+<span class="w">  </span><span class="nt">"items"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">    </span><span class="p">{</span><span class="w"></span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">        </span><span class="s2">"h-entry"</span><span class="w"></span>
+<span class="w">      </span><span class="p">],</span><span class="w"></span>
+<span class="w">      </span><span class="nt">"properties"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">          </span><span class="s2">"Microformats are amazing"</span><span class="w"></span>
+<span class="w">        </span><span class="p">],</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"author"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">          </span><span class="p">{</span><span class="w"></span>
+<span class="w">            </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"W. Developer"</span><span class="p">,</span><span class="w"></span>
+<span class="w">            </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">              </span><span class="s2">"h-card"</span><span class="w"></span>
+<span class="w">            </span><span class="p">],</span><span class="w"></span>
+<span class="w">            </span><span class="nt">"properties"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"></span>
+<span class="w">              </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">                </span><span class="s2">"W. Developer"</span><span class="w"></span>
+<span class="w">              </span><span class="p">],</span><span class="w"></span>
+<span class="w">              </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">                </span><span class="s2">"http://example.com"</span><span class="w"></span>
+<span class="w">              </span><span class="p">]</span><span class="w"></span>
+<span class="w">            </span><span class="p">}</span><span class="w"></span>
+<span class="w">          </span><span class="p">}</span><span class="w"></span>
+<span class="w">        </span><span class="p">],</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"published"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">          </span><span class="s2">"2013-06-13 12:00:00"</span><span class="w"></span>
+<span class="w">        </span><span class="p">],</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"summary"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">          </span><span class="s2">"In which I extoll the virtues of using microformats."</span><span class="w"></span>
+<span class="w">        </span><span class="p">],</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"></span>
+<span class="w">          </span><span class="p">{</span><span class="w"></span>
+<span class="w">            </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Blah blah blah"</span><span class="p">,</span><span class="w"></span>
+<span class="w">            </span><span class="nt">"html"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;p&gt;Blah blah blah&lt;/p&gt;"</span><span class="w"></span>
+<span class="w">          </span><span class="p">}</span><span class="w"></span>
+<span class="w">        </span><span class="p">]</span><span class="w"></span>
+<span class="w">      </span><span class="p">}</span><span class="w"></span>
+<span class="w">    </span><span class="p">}</span><span class="w"></span>
+<span class="w">  </span><span class="p">]</span><span class="w"></span>
+<span class="p">}</span><span class="w"></span>
+</pre></div>
+<h2><span class="mw-headline" id="Get_started"><a class="dashAnchor" name="//apple_ref/cpp/Section/Get%20started"></a>Get started</span></h2>
 <p>The class <b><code><a class="dashAnchor" name="//apple_ref/cpp/Object/h-entry"></a>h-entry</code></b> is a <i>root class name</i> that indicates the presence of an h-entry.
 </p><p><b>p-name</b>, <b>p-author</b>, <b>dt-published</b> and the other h-entry property classnames listed below define properties of the h-entry.
 </p><p>Note: The purpose of an entry is to place it around both the explicitly written content (in the content property or in other specific properties for non-textual content or responses) and whatever else is the context for that content, including properties for when it was published and/or updated, who created it, tags or categorization, and links to what the content is a response to (perhaps with a quoted excerpt) and/or links to syndicated copies.
 </p>
-<a name="Properties"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Properties"></a> Properties </span></h2>
-<p>h-entry properties, inside an element with class <b>h-entry</b>. All properties are optional.
+<h2><span class="mw-headline" id="Properties"><a class="dashAnchor" name="//apple_ref/cpp/Section/Properties"></a>Properties</span></h2>
+<p>h-entry properties, inside an element with class <b>h-entry</b>. All properties are both optional and may have multiple instances, e.g. multiple name, url, photo etc. properties.
 </p>
-<ul><li> See <a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a> to learn more about property classnames.
-</li></ul>
-<a name="Core_Properties"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Core%20Properties"></a> Core Properties </span></h3>
+<ul><li>See <a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a> to learn more about property classnames.</li></ul>
+<h3><span class="mw-headline" id="Core_Properties"><a class="dashAnchor" name="//apple_ref/cpp/Section/Core%20Properties"></a>Core Properties</span></h3>
 <p>The following <i>core</i> h-entry properties have broad consensus and are broadly interoperably published and consumed:
 </p>
-<ul><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-name"></a>p-name</code></b> - entry name/title
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-summary"></a>p-summary</code></b> - short entry summary
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/e-content"></a>e-content</code></b> - full content of the entry
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/dt-published"></a>dt-published</code></b> - when the entry was published
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/dt-updated"></a>dt-updated</code></b> - when the entry was updated
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-author"></a>p-author</code></b> - who wrote the entry, optionally embedded <a href="h-card.html" title="h-card">h-card</a>(s)
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-category"></a>p-category</code></b> - entry categories/tags
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-url"></a>u-url</code></b> - entry permalink URL
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-uid"></a>u-uid</code></b> - universally unique identifier, typically canonical entry URL
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location"></a>p-location</code></b> - location the entry was posted from, optionally embed <a href="h-card.html" title="h-card">h-card</a>, <a href="h-adr.html" title="h-adr">h-adr</a>, or <a href="h-geo.html" title="h-geo">h-geo</a>
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-syndication"></a>u-syndication</code></b> - URL(s) of syndicated copies of this post. The property equivalent of <a href="http://microformats.org/wiki/rel-syndication" title="rel-syndication">rel-syndication</a> (<a class="external text" href="http://erinjo.is/2014/checked-into-rockit-colabs-23" rel="nofollow" title="http://erinjo.is/2014/checked-into-rockit-colabs-23">example</a>)
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-in-reply-to"></a>u-in-reply-to</code></b> - the URL which the h-entry is considered reply to (i.e. doesn’t make sense without context, could show up in comment thread), optionally an embedded <a href="h-cite.html" title="h-cite">h-cite</a> (<a class="external text" href="http://indiewebcamp.com/reply-context" rel="nofollow" title="http://indiewebcamp.com/reply-context">reply-context</a>) (<a class="external text" href="http://waterpigs.co.uk/notes/4V2DjG/" rel="nofollow" title="http://waterpigs.co.uk/notes/4V2DjG/">example</a>)
-</li><li> <b><code id="p-rsvp"><a class="dashAnchor" name="//apple_ref/cpp/Property/p-rsvp"></a>p-rsvp</code></b> (enum, use &lt;data&gt; element or <a href="http://microformats.org/wiki/value-class-pattern" title="value-class-pattern">value-class-pattern</a>)
-<ul><li> "yes", "no", "maybe", "interested". Case-insensitive values, normalized to lowercase. Examples:
-</li><li> <code>... &lt;data class="p-rsvp" value="yes"&gt;is going&lt;/data&gt; to ...</code>, or
-</li><li> <code>... &lt;data class="p-rsvp" value="maybe"&gt;might go&lt;/data&gt; to ...</code>
-</li><li> <code>... &lt;data class="p-rsvp" value="no"&gt;unable to go&lt;/data&gt; to ...</code>
-</li><li> <code>... &lt;data class="p-rsvp" value="interested"&gt;am interested/tracking/watching&lt;/data&gt;  ...</code>
-</li></ul>
-</li><li> <b><code id="u-like-of"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-like-of"></a>u-like-of</code></b> - the URL which the h-entry is considered a “like” (favorite, star) of. Optionally an embedded <a href="h-cite.html" title="h-cite">h-cite</a>
-</li><li> <b><code id="u-repost-of"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-repost-of"></a>u-repost-of</code></b> - the URL which the h-entry is considered a “repost” of. Optionally an embedded <a href="h-cite.html" title="h-cite">h-cite</a>.
-</li></ul>
-<a name="Draft_Properties"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Draft%20Properties"></a> Draft Properties </span></h3>
+<ul><li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-name"></a>p-name</code></b> - entry name/title</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-summary"></a>p-summary</code></b> - short entry summary</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/e-content"></a>e-content</code></b> - full content of the entry</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/dt-published"></a>dt-published</code></b> - when the entry was published</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/dt-updated"></a>dt-updated</code></b> - when the entry was updated</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-author"></a>p-author</code></b> - who wrote the entry, optionally embedded <a href="h-card.html" title="h-card">h-card</a>(s)</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-category"></a>p-category</code></b> - entry categories/tags</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-url"></a>u-url</code></b> - entry permalink URL</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-uid"></a>u-uid</code></b> - universally unique identifier, typically canonical entry URL</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location"></a>p-location</code></b> - location the entry was posted from, optionally embed <a href="h-card.html" title="h-card">h-card</a>, <a href="h-adr.html" title="h-adr">h-adr</a>, or <a href="h-geo.html" title="h-geo">h-geo</a></li>
+<li><b><code id="u-syndication"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-syndication"></a>u-syndication</code></b> - URL(s) of syndicated copies of this post. The property equivalent of <a href="https://microformats.org/wiki/rel-syndication" title="rel-syndication">rel-syndication</a> (<a class="external text" href="https://web.archive.org/web/20141027120218/http://erinjo.is:80/2014/checked-into-rockit-colabs-23" rel="nofollow">archived example</a>)</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-in-reply-to"></a>u-in-reply-to</code></b> - the URL which the h-entry is considered reply to (i.e. doesn’t make sense without context, could show up in comment thread), optionally an embedded <a href="h-cite.html" title="h-cite">h-cite</a> (<a class="external text" href="http://indiewebcamp.com/reply-context" rel="nofollow">reply-context</a>) (<a class="external text" href="https://kartikprabhu.com/notes/re-citizen-of-indieweb" rel="nofollow">example</a>)</li>
+<li><b><code id="p-rsvp"><a class="dashAnchor" name="//apple_ref/cpp/Property/p-rsvp"></a>p-rsvp</code></b> (enum, use &lt;data&gt; element or <a href="https://microformats.org/wiki/value-class-pattern" title="value-class-pattern">value-class-pattern</a>)
+<ul><li>"yes", "no", "maybe", "interested". Case-insensitive values, normalized to lowercase. Examples:</li>
+<li><code>... &lt;data class="p-rsvp" value="YES"&gt;is going&lt;/data&gt; to ...</code>, or</li>
+<li><code>... &lt;data class="p-rsvp" value="Maybe"&gt;might go&lt;/data&gt; to ...</code></li>
+<li><code>... &lt;data class="p-rsvp" value="no"&gt;unable to go&lt;/data&gt; to ...</code></li>
+<li><code>... &lt;data class="p-rsvp" value="interested"&gt;am interested/tracking/watching&lt;/data&gt;  ...</code></li></ul></li>
+<li><b><code id="u-like-of"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-like-of"></a>u-like-of</code></b> - the URL which the h-entry is considered a “like” (favorite, star) of. Optionally an embedded <a href="h-cite.html" title="h-cite">h-cite</a></li>
+<li><b><code id="u-repost-of"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-repost-of"></a>u-repost-of</code></b> - the URL which the h-entry is considered a “repost” of. Optionally an embedded <a href="h-cite.html" title="h-cite">h-cite</a>.</li></ul>
+<h3><span class="mw-headline" id="Draft_Properties"><a class="dashAnchor" name="//apple_ref/cpp/Section/Draft%20Properties"></a>Draft Properties</span></h3>
 <p>The following draft properties are in use in the wild (published and consumed), and are under strong consideration, but are not yet part of the core:
 </p>
-<ul><li> <b><code id="p-comment"><a class="dashAnchor" name="//apple_ref/cpp/Property/p-comment"></a>p-comment</code></b> - optionally embedded (or nested?) <a href="h-cite.html" title="h-cite">h-cite</a>(s), each of which is a comment on/reply to the parent h-entry. See <a href="http://microformats.org/wiki/comment-brainstorming" title="comment-brainstorming">comment-brainstorming</a> (<a class="external text" href="http://waterpigs.co.uk/notes/4V2DjG/" rel="nofollow" title="http://waterpigs.co.uk/notes/4V2DjG/">example</a>)
-</li><li> <b><code id="u-photo"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-photo"></a>u-photo</code></b> - one or more photos that is/are considered the primary content of the entry, unless there is a <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location%20h-card"></a>p-location h-card</code>, which is still considered a "checkin" (i.e. with a photo). Otherwise the presence of a u-photo means the name of the entry should be interpreted as a caption on the photo, and the summary/content should be interpreted as a description of the photo.
-</li><li> <b><code id="u-video"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-video"></a>u-video</code></b> - special u- parsing rules for <code>&lt;video src&gt; &amp; &lt;source src&gt;</code>
-</li></ul>
-<p><br/>
+<ul><li><b><code id="p-comment"><a class="dashAnchor" name="//apple_ref/cpp/Property/p-comment"></a>p-comment</code></b> - optionally embedded (or nested?) <a href="h-cite.html" title="h-cite">h-cite</a>(s), each of which is a comment on/reply to the parent h-entry. See <a href="https://microformats.org/wiki/comment-brainstorming" title="comment-brainstorming">comment-brainstorming</a> (<a class="external text" href="http://waterpigs.co.uk/notes/4V2DjG/" rel="nofollow">example</a>)
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/20" rel="nofollow">Issue 20</a></li></ul></li>
+<li><b><code id="u-photo"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-photo"></a>u-photo</code></b> - one or more photos that is/are considered the primary content of the entry, unless there is a <code>p-location h-card</code>, which is still considered a "checkin" (i.e. with a photo). Otherwise the presence of a u-photo means the name of the entry should be interpreted as a caption on the photo, and the summary/content should be interpreted as a description of the photo.
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/4" rel="nofollow">Issue 4: u-photo draft-&gt;core bc way more than 3+ pub and consuming impls/sites</a>
+<ul><li>depends on: <a class="external text" href="https://github.com/microformats/h-entry/issues/24" rel="nofollow">Issue 24: Update Definition of Draft Property u-photo</a></li>
+<li>depends on: <a class="external text" href="https://github.com/microformats/h-entry/issues/23" rel="nofollow">Issue 23: E-Content Overlaps with u-photo and similar properties</a></li></ul></li>
+<li>Proposed (issue TBF): A <code>u-photo</code> property MUST be on an element that provides a text description for the image (e.g. <code>&lt;img alt=""&gt;</code>) UNLESS the image is already described inside the contents a text property such as <code>p-name</code>, <code>p-summary</code>, or <code>e-content</code></li></ul></li>
+<li><b><code id="u-video"><a class="dashAnchor" name="//apple_ref/cpp/Property/u-video"></a>u-video</code></b> - special u- parsing rules for <code>&lt;video src&gt; &amp; &lt;source src&gt;</code>
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/5" rel="nofollow">Issue 5</a></li></ul></li></ul>
+<h3><span class="mw-headline" id="Proposed_Additions"><a class="dashAnchor" name="//apple_ref/cpp/Section/Proposed%20Additions"></a>Proposed Additions</span></h3>
+<p>The following properties are proposed additions based on various use-cases, such as existing <a href="https://microformats.org/wiki/link-preview-brainstorming" title="link-preview-brainstorming">link preview</a> markup conventions, but are awaiting citations of use across multiple sites in the wild, and at least one reader / real world consuming code example:
 </p>
-<a name="Proposed_Additions"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Proposed%20Additions"></a> Proposed Additions </span></h3>
-<p>The following properties are proposed additions based on various use-cases, such as existing <a href="http://microformats.org/wiki/link-preview-brainstorming" title="link-preview-brainstorming">link preview</a> markup conventions, but are awaiting citations of use across multiple sites in the wild, and at least one reader / real world consuming code example:
-</p>
-<ul><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-audio"></a>u-audio</code></b> - special u- parsing rules for <code>&lt;audio src&gt; &amp; &lt;source src&gt;</code>. Examples: <a class="external text" href="http://transportini.com/" rel="nofollow" title="http://transportini.com/">Transportini</a>,<a class="external text" href="https://indieweb.org/podcast#How_to_podcast_with_h-feed" rel="nofollow" title="https://indieweb.org/podcast#How_to_podcast_with_h-feed">possibly more</a>
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-like"></a>u-like</code></b> - similar to p-comment, URL to a like post of the current post, e.g. in a responses list or facepile.
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-repost"></a>u-repost</code></b> - similar to u-like, URL to a repost of the current post, e.g. in a responses list or facepile.
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-bookmark-of"></a>u-bookmark-of</code></b> - indicates this h-entry is a bookmark of another URL. the value can be a URL or an <a href="h-cite.html" title="h-cite">h-cite</a>. See <a class="external text" href="https://indieweb.org/bookmark" rel="nofollow" title="https://indieweb.org/bookmark">indieweb.org/bookmark</a> for examples in the wild.
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-featured"></a>u-featured</code></b> - a representative photo or image for the entry, e.g. primary photo for an article or subject-cropped photo, suitable for use in a <a href="http://microformats.org/wiki/link-preview" title="link-preview">link-preview</a>.
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-latitude"></a>p-latitude</code></b> - latitude of the location of the entry
-</li><li> <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-longitude"></a>p-longitude</code></b> - longitude of the location of the entry
-</li></ul>
+<ul><li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-audio"></a>u-audio</code></b> - special u- parsing rules for <code>&lt;audio src&gt; &amp; &lt;source src&gt;</code>. Examples: <a class="external text" href="http://transportini.com/" rel="nofollow">Transportini</a>,<a class="external text" href="https://indieweb.org/podcast#How_to_podcast_with_h-feed" rel="nofollow">possibly more</a>
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/6" rel="nofollow">Issue 6</a></li></ul></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-like"></a>u-like</code></b> - similar to p-comment, URL to a like post of the current post, e.g. in a responses list or facepile.
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/31" rel="nofollow">Issue 32</a></li></ul></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-repost"></a>u-repost</code></b> - similar to u-like, URL to a repost of the current post, e.g. in a responses list or facepile.
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/30" rel="nofollow">Issue 30</a></li></ul></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-bookmark-of"></a>u-bookmark-of</code></b> - indicates this h-entry is a bookmark of another URL. Optionally an <a href="h-cite.html" title="h-cite">h-cite</a>. See <a class="external text" href="https://indieweb.org/bookmark" rel="nofollow">indieweb.org/bookmark</a> for examples in the wild.
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/12" rel="nofollow">Issue 12</a></li></ul></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-featured"></a>u-featured</code></b> - a representative photo or image for the entry, e.g. primary photo for an article or subject-cropped photo, suitable for use in a <a href="https://microformats.org/wiki/link-preview" title="link-preview">link-preview</a>.
+<ul><li>+1 sknebel: <a class="external free" href="https://github.com/microformats/h-entry/issues/14" rel="nofollow">https://github.com/microformats/h-entry/issues/14</a></li></ul></li>
+<li>Location Properties - <a class="external free" href="https://github.com/microformats/h-entry/issues/29" rel="nofollow">https://github.com/microformats/h-entry/issues/29</a>
+<ul><li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-latitude"></a>p-latitude</code></b> - latitude of the location of the entry</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-longitude"></a>p-longitude</code></b> - longitude of the location of the entry</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-altitude"></a>p-altitude</code></b> - altitude of the location of the entry</li></ul></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-duration"></a>p-duration</code></b> - duration of an audio or video file in the entry. <a class="external free" href="https://indieweb.org/duration" rel="nofollow">https://indieweb.org/duration</a> Multiple publishers and consumers in the wild; <a class="external free" href="https://github.com/snarfed/granary/issues/169" rel="nofollow">https://github.com/snarfed/granary/issues/169</a> more background.
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/21" rel="nofollow">Issue 21</a></li></ul></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-size"></a>p-size</code></b> - size in bytes of an audio or video file in the entry. <a class="external free" href="https://indieweb.org/size" rel="nofollow">https://indieweb.org/size</a> Multiple publishers and consumers in the wild; <a class="external free" href="https://github.com/snarfed/granary/issues/169" rel="nofollow">https://github.com/snarfed/granary/issues/169</a> more background.</li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-listen-of"></a>u-listen-of</code></b> - also known as a 'scrobble', indicates this h-entry is a listen of another URL. Optionally an h-cite. <a class="external free" href="https://github.com/microformats/h-entry/issues/11" rel="nofollow">https://github.com/microformats/h-entry/issues/11</a></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-watch-of"></a>u-watch-of</code></b> - indicates this h-entry is a watch of another URL, a visual version of the scrobble. Optionally an h-cite. <a class="external free" href="https://github.com/microformats/h-entry/issues/17" rel="nofollow">https://github.com/microformats/h-entry/issues/17</a></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-read-of"></a>p-read-of</code></b> - indicates this h-entry is a read post of some written work (book or other document). The value can be the title of the work or an h-cite. Proposal also mentions <code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-read-of"></a>u-read-of</code>, where the value would be a URL to the written work or a representative citation page. <a class="external free" href="https://github.com/microformats/h-entry/issues/10" rel="nofollow">https://github.com/microformats/h-entry/issues/10</a></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-translation-of"></a>u-translation-of</code></b> - indicates this h-entry is a translation of the linked URL into another language. Can be used in the same way as the existing <code>u-like-of</code> and <code>u-repost-of</code> properties, with just the URL to the original h-entry, or (optionally) contain an embedded <code><a class="dashAnchor" name="//apple_ref/cpp/Object/h-cite"></a>h-cite</code>. <a class="external free" href="https://github.com/microformats/h-entry/issues/26" rel="nofollow">https://github.com/microformats/h-entry/issues/26</a></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-checkin"></a>u-checkin</code></b> - the URL of the venue/location h-card which the h-entry is considered a “checkin” of. Optionally an embedded h-card. <a class="external free" href="https://github.com/microformats/h-entry/issues/15" rel="nofollow">https://github.com/microformats/h-entry/issues/15</a></li>
+<li><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-review-of"></a>u-review-of</code></b> - the URL which the h-entry is considered a review of, optionally an embedded h-cite, h-card, h-event, or h-item. This could allow retirement of the h-review as unnecessary, in theory.
+<ul><li><a class="external text" href="https://github.com/microformats/h-entry/issues/32" rel="nofollow">Issue 32</a></li></ul></li></ul>
 <p>The following interpretation is also proposed addition:
 </p>
-<ul><li> if the <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location"></a>p-location</code> is also an embedded <a href="h-card.html" title="h-card">h-card</a>, the entry is treated as a "checkin".
-<ul><li> -1 <a href="http://microformats.org/wiki/User:Aaronpk" title="User:Aaronpk">Aaronpk</a> 14:22, 19 January 2017 (UTC) <a class="external text" href="https://aaronparecki.com/2017/01/13/21/" rel="nofollow" title="https://aaronparecki.com/2017/01/13/21/">this post</a> is not a checkin, but has an h-card as the p-location property. 
-</li></ul>
-</li></ul>
-<p>Note: As <strong class="selflink">h-entry</strong> usage grows to express and consume different kinds of content, we expect additional properties may be proposed and iterated as demonstrated by real-world needs, usage, and interoperability.
+<ul><li>if the <code>p-location</code> is also an embedded <a href="h-card.html" title="h-card">h-card</a>, the entry is treated as a "checkin".
+<ul><li>-1 <a href="https://microformats.org/wiki/User:Aaronpk" title="User:Aaronpk">Aaronpk</a> 14:22, 19 January 2017 (UTC) <a class="external text" href="https://aaronparecki.com/2017/01/13/21/" rel="nofollow">this post</a> is not a checkin, but has an h-card as the p-location property.</li></ul></li></ul>
+<p>Note: As <a class="mw-selflink selflink">h-entry</a> usage grows to express and consume different kinds of content, we expect additional properties may be proposed and iterated as demonstrated by real-world needs, usage, and interoperability.
 </p>
-<a name="Property_Details"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Property%20Details"></a> Property Details </span></h2>
+<h3><span class="mw-headline" id="Proposing_and_upgrading"><a class="dashAnchor" name="//apple_ref/cpp/Section/Proposing%20and%20upgrading"></a>Proposing and upgrading</span></h3>
+<p>How do you add proposed properties and then upgrade them to draft and then core properties?
+</p><p>See: <a href="h-entry.html#change_control" title="h-entry">change control</a>
+</p>
+<h2><span class="mw-headline" id="Property_Details"><a class="dashAnchor" name="//apple_ref/cpp/Section/Property%20Details"></a>Property Details</span></h2>
 <p>This section is a stub.
 </p>
-<a name="p-location"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/p-location"></a> p-location </span></h3>
-<p><b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location"></a>p-location</code></b> has been re-used from <a href="h-event.html" title="h-event">h-event</a>.
+<h3><span class="mw-headline" id="p-location"><a class="dashAnchor" name="//apple_ref/cpp/Section/p-location"></a>p-location</span></h3>
+<p><b><code>p-location</code></b> has been re-used from <a href="h-event.html" title="h-event">h-event</a>.
 </p>
-<a name="FAQ"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/FAQ"></a> FAQ </span></h2>
-<a name="p-name_of_a_note"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/p-name%20of%20a%20note"></a> p-name of a note </span></h3>
+<h2><span class="mw-headline" id="FAQ"><a class="dashAnchor" name="//apple_ref/cpp/Section/FAQ"></a>FAQ</span></h2>
+<h3><span class="mw-headline" id="p-name_of_a_note"><a class="dashAnchor" name="//apple_ref/cpp/Section/p-name%20of%20a%20note"></a>p-name of a note</span></h3>
 <div class="discussion">
-<ul><li> <b>What is the <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-name"></a>p-name</code> of a <a class="external text" href="http://indiewebcamp.com/note" rel="nofollow" title="http://indiewebcamp.com/note">note</a>?</b>
-<ul><li> A few options, from simplest to most detailed.
-<ul><li> <b>same as the p-content/e-content</b> property.
-</li><li> <b>same as the <code>title</code> element</b> on the note permalink post page. When publishing a note on its own permalink post page, the contents of the note are likely abbreviated for the title of the page. The same abbreviation can be used for the p-name.
-</li><li> <b>first sentence of the p-content/e-content</b> property. It may be better for <a class="external text" href="http://indiewebcamp.com/syndication" rel="nofollow" title="http://indiewebcamp.com/syndication">syndication</a> and <a href="http://microformats.org/wiki/link-preview" title="link-preview">link-preview</a> purposes to provide just the first sentence of the note as the <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-name"></a>p-name</code>. Similarly if only a portion of the content is syndicated to other sites, that portion can be marked up as the <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-summary"></a>p-summary</code>.
-</li></ul>
-</li></ul>
-</li></ul>
+<ul><li><b>What is the <code>p-name</code> of a <a class="external text" href="https://indieweb.org/note" rel="nofollow">note</a>?</b>
+<ul><li>You probably should avoid adding <code>p-name</code> to notes. See <a class="external free" href="https://indieweb.org/note" rel="nofollow">https://indieweb.org/note</a> for more discussion of the topic.</li></ul></li></ul>
 </div>
-<a name="venue_an_entry_was_posted_from"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/venue%20an%20entry%20was%20posted%20from"></a> venue an entry was posted from </span></h3>
+<h3><span class="mw-headline" id="venue_an_entry_was_posted_from"><a class="dashAnchor" name="//apple_ref/cpp/Section/venue%20an%20entry%20was%20posted%20from"></a>venue an entry was posted from</span></h3>
 <div class="discussion">
-<ul><li> <b>How do you indicate a named venue where an entry was posted from? Like a restaurant or park.</b>
-<ul><li> Use an embedded <a href="h-card.html" title="h-card">h-card</a> microformat on a <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location"></a>p-location</code> property value.
-</li></ul>
-</li></ul>
+<ul><li><b>How do you indicate a named venue where an entry was posted from? Like a restaurant or park.</b>
+<ul><li>Use an embedded <a href="h-card.html" title="h-card">h-card</a> microformat on a <code>p-location</code> property value.</li></ul></li></ul>
 </div>
-<a name="address_an_entry_was_posted_from"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/address%20an%20entry%20was%20posted%20from"></a> address an entry was posted from </span></h3>
+<h3><span class="mw-headline" id="address_an_entry_was_posted_from"><a class="dashAnchor" name="//apple_ref/cpp/Section/address%20an%20entry%20was%20posted%20from"></a>address an entry was posted from</span></h3>
 <div class="discussion">
-<ul><li> <b>How do you indicate the address where an entry was posted from? Like a restaurant or park.</b>
-<ul><li> If the address is just part of a named venue, see above, use an <a href="h-card.html" title="h-card">h-card</a>
-</li><li> Otherwise use an embedded <a href="h-adr.html" title="h-adr">h-adr</a> microformat on a <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location"></a>p-location</code> property value.
-</li></ul>
-</li></ul>
+<ul><li><b>How do you indicate the address where an entry was posted from? Like a restaurant or park.</b>
+<ul><li>If the address is just part of a named venue, see above, use an <a href="h-card.html" title="h-card">h-card</a></li>
+<li>Otherwise use an embedded <a href="h-adr.html" title="h-adr">h-adr</a> microformat on a <code>p-location</code> property value.</li></ul></li></ul>
 </div>
-<a name="lat_long_an_entry_was_posted_from"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/lat%20long%20an%20entry%20was%20posted%20from"></a> lat long an entry was posted from </span></h3>
+<h3><span class="mw-headline" id="lat_long_an_entry_was_posted_from"><a class="dashAnchor" name="//apple_ref/cpp/Section/lat%20long%20an%20entry%20was%20posted%20from"></a>lat long an entry was posted from</span></h3>
 <div class="discussion">
-<ul><li> <b>How do you indicate the latitude and longitude of where an entry was posted from?</b>
-<ul><li> If the location has a name in addition to latitude and longitude, see above, use an <a href="h-card.html" title="h-card">h-card</a>
-</li><li> Otherwise if there is an address in addition to latitude and longitude, see above, use an <a href="h-adr.html" title="h-adr">h-adr</a>
-</li><li> Otherwise use an embedded <a href="h-geo.html" title="h-geo">h-geo</a> microformat on a <code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-location"></a>p-location</code> property value.
-</li></ul>
-</li></ul>
+<ul><li><b>How do you indicate the latitude and longitude of where an entry was posted from?</b>
+<ul><li>If the location has a name in addition to latitude and longitude, see above, use an <a href="h-card.html" title="h-card">h-card</a></li>
+<li>Otherwise if there is an address in addition to latitude and longitude, see above, use an <a href="h-adr.html" title="h-adr">h-adr</a></li>
+<li>Otherwise use an embedded <a href="h-geo.html" title="h-geo">h-geo</a> microformat on a <code>p-location</code> property value.</li></ul></li></ul>
 </div>
-<a name="dt-published_property_and_HTML5_time_element"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/dt-published%20property%20and%20HTML5%20time%20element"></a> dt-published property and HTML5 time element </span></h3>
+<h3><span class="mw-headline" id="dt-published_property_and_HTML5_time_element"><a class="dashAnchor" name="//apple_ref/cpp/Section/dt-published%20property%20and%20HTML5%20time%20element"></a>dt-published property and HTML5 time element</span></h3>
 <div class="discussion">
-<ul><li> <b>Does the dt-published property need to be a time element?</b>
-<ul><li> The <code><a class="dashAnchor" name="//apple_ref/cpp/Property/dt-published"></a>dt-published</code> property should be a <code>&lt;time&gt;</code> element so that you can take advantage of HTML5's "datetime" property.
-</li><li> This lets you specify a human-readable date in the value of the attribute, and the ISO8601 machine-readable date in the "datetime" property.
-</li></ul>
-</li></ul>
+<ul><li><b>Does the dt-published property need to be a time element?</b>
+<ul><li>The <code>dt-published</code> property should be a <code>&lt;time&gt;</code> element so that you can take advantage of HTML5's "datetime" property.</li>
+<li>This lets you specify a human-readable date in the value of the attribute, and the ISO8601 machine-readable date in the "datetime" property.</li></ul></li></ul>
 </div>
-<a name="what_is_the_bare_minimum_list_of_required_properties_on_an_h-entry"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/what%20is%20the%20bare%20minimum%20list%20of%20required%20properties%20on%20an%20h-entry"></a> what is the bare minimum list of required properties on an h-entry </span></h3>
-<div class="discussion">
-<ul><li> What is the bare minimum list of required properties on an h-entry?
-<ul><li> No properties are explicitly required, but in practice a h-entry should have the following properties at a minimum for consumers:
-</li></ul>
-</li></ul>
-</div>
-<ul><li> <code>name</code> (can be implied)
-</li><li> <code>url</code> (can be implied)
-</li><li> <code>published</code> — if there is no "published" date for the "entry", then reconsider whether it is correct (or worth) marking it up as an entry.
-</li></ul>
-<div class="discussion">
-<ul><li> What properties should an h-entry have in addition to the bare minimum?
-<ul><li> Beyond the bare minimum, a typical h-entry should have the following as well:
-</li></ul>
-</li></ul>
-</div>
-<ul><li> <code>content</code> (or <code>summary</code> at least) - especially for structured content. For a plain text note, the content/summary (whichever is used) should be the same as the <code>name</code>, otherwise it will be implied from the text content of the root element.
-</li><li> <code>name</code> - for explicitly named/titled entries. Otherwise the entry is assumed to be a "title-less" note (like a tweet).
-</li><li> <code>author</code> - including a nested <code><a class="dashAnchor" name="//apple_ref/cpp/Object/h-card"></a><a href="h-card.html" title="h-card">h-card</a></code> with author details like name, photo, url.
-</li></ul>
-<a name="Examples_in_the_wild"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Examples%20in%20the%20wild"></a> Examples in the wild </span></h2>
+<h3><span class="mw-headline" id="what_is_the_bare_minimum_list_of_required_properties_on_an_h-entry"><a class="dashAnchor" name="//apple_ref/cpp/Section/what%20is%20the%20bare%20minimum%20list%20of%20required%20properties%20on%20an%20h-entry"></a>what is the bare minimum list of required properties on an h-entry</span></h3>
+<dl><dt>What is the bare minimum list of required properties on an h-entry?</dt>
+<dd>No properties are explicitly required, but in practice a h-entry should have the following properties at a minimum for consumers:
+<ul><li><code>url</code></li>
+<li><code>published</code> — if there is no "published" date for the "entry", then reconsider whether it is correct (or worth) marking it up as an entry.</li></ul></dd></dl>
+<dl><dt>What properties should an h-entry have in addition to the bare minimum?</dt>
+<dd>Beyond the bare minimum, a typical h-entry should have the following as well:
+<ul><li><code>content</code> (or <code>summary</code> at least) - especially for structured content. For a plain text note, the content/summary (whichever is used) should be the same as the <code>name</code>, otherwise it will be implied from the text content of the root element.</li>
+<li><code>name</code> - for explicitly named/titled entries like blog posts and articles. Otherwise the entry is assumed to be a "title-less" <a class="external text" href="https://indieweb.org/note" rel="nofollow">note</a> (like a tweet).</li>
+<li><code>author</code> - including a nested <code><a class="dashAnchor" name="//apple_ref/cpp/Object/h-card"></a><a href="h-card.html" title="h-card">h-card</a></code> with author details like name, photo, url.</li></ul></dd></dl>
+<h2><span class="mw-headline" id="Examples_in_the_wild"><a class="dashAnchor" name="//apple_ref/cpp/Section/Examples%20in%20the%20wild"></a>Examples in the wild</span></h2>
 <p>Real world in the wild examples of sites and services that publish or consume h-entry:
 </p>
-<ul><li> ... add uses of h-entry you see in the wild here.
-</li><li> ind.ie mark up their <a class="external text" href="https://ind.ie/blog" rel="nofollow" title="https://ind.ie/blog">blog</a> listing and <a class="external text" href="https://ind.ie/blog/autumn-events-2014/" rel="nofollow" title="https://ind.ie/blog/autumn-events-2014/">permalink</a> pages with h-entry
-</li><li> David John Mead marks up his profile, blog posts and comments with h-card, h-entry and h-cite on <a class="external text" href="http://davidjohnmead.com/" rel="nofollow" title="http://davidjohnmead.com">davidjohnmead.com</a>
-</li><li> <a href="http://microformats.org/wiki/User:Brian" title="User:Brian">Brian Suda</a> marks up his blog posts up with h-entry and h-card on <a class="external text" href="http://optional.is/required/" rel="nofollow" title="http://optional.is/required/">optional.is</a>
-</li><li> Ashton McAllen marks up his blog posts, reposts, comments and likes with h-entry, h-card and h-cite on <a class="external text" href="http://acegiak.net/" rel="nofollow" title="http://acegiak.net/">acegiak.net</a>
-</li><li> Emma Kuo marks up her blog posts and notes with h-entry and h-card on <a class="external text" href="http://notenoughneon.com/" rel="nofollow" title="http://notenoughneon.com/">notenoughneon.com</a>
-</li><li> Scott Jenson marks up his blog posts with h-entry and h-card on <a class="external text" href="http://jenson.org/" rel="nofollow" title="http://jenson.org/">jenson.org</a>
-</li><li> Emily McAllen marks up her blog posts with h-entry and h-card on <a class="external text" href="http://blackwoolholiday.com/" rel="nofollow" title="http://blackwoolholiday.com/">blackwoolholiday.com</a>
-</li><li> Ryan Barrett marks up his blog posts, notes, replies and likes with h-entry and h-card on <a class="external text" href="https://snarfed.org/" rel="nofollow" title="https://snarfed.org/">snarfed.org</a>
-</li><li> Barry Frost marks up his notes with h-entry, h-card and h-cite on <a class="external text" href="http://barryfrost.com/" rel="nofollow" title="http://barryfrost.com/">barryfrost.com</a>
-</li><li> Amber Case marks up her profile, blog posts, replies and notes with h-entry and h-card on <a class="external text" href="http://caseorganic.com/" rel="nofollow" title="http://caseorganic.com/">caseorganic.com</a>
-</li><li> Johannes Ernst marks up his blog posts with h-entry on <a class="external text" href="http://upon2020.com/blog/" rel="nofollow" title="http://upon2020.com/blog/">upon2020.com</a>
-</li><li> Michiel de Jong marks up his profile and notes with h-entry and h-card on <a class="external text" href="https://michielbdejong.com/" rel="nofollow" title="https://michielbdejong.com/">michielbdejong.com</a>
-</li><li> Mike Taylor marks up his profile and blog posts with h-card and h-entry on <a class="external text" href="https://bear.im/bearlog/" rel="nofollow" title="https://bear.im/bearlog/">bear.im</a>
-</li><li> Erin Jo Ritchey marks up her profile, posts and comments using h-card, h-entry and h-cite with idno on <a class="external text" href="http://erinjo.is/" rel="nofollow" title="http://erinjo.is/">erinjo.is</a>
-</li><li> Jeena Paradies marks up his profile, blog posts, notes and comments using h-card, h-entry and h-cite on <a class="external text" href="https://jeena.net/" rel="nofollow" title="https://jeena.net/">jeena.net</a>
-</li><li> Andy Sylvester marks up his profile, blog posts and comments using h-card and h-entry on <a class="external text" href="http://andysylvester.com/2014/03/01/howto-setting-up-the-selfoss-feed-reader-with-microformats-support/" rel="nofollow" title="http://andysylvester.com/2014/03/01/howto-setting-up-the-selfoss-feed-reader-with-microformats-support/">andysylvester.com</a> (note: as of 2014-03-13 using h-entry for comments instead of correct h-cite --<a href="http://microformats.org/wiki/User:Barnabywalters" title="User:Barnabywalters">bw</a> 14:44, 13 March 2014 (UTC))
-</li><li> Chloe Weil marks up her blog posts with h-entry on <a class="external text" href="http://chloeweil.com/blog" rel="nofollow" title="http://chloeweil.com/blog">chloeweil.com</a>
-</li><li> Christophe Ducamp marks up his blog posts and profile with h-entry and h-card on <a class="external text" href="http://christopheducamp.com/" rel="nofollow" title="http://christopheducamp.com/">christopheducamp.com</a>
-</li><li> Glenn Jones marks up his blog posts, notes, replies, profile and comments with h-entry, h-card and h-cite on <a class="external text" href="http://glennjones.net/" rel="nofollow" title="http://glennjones.net/">glennjones.net</a>
-</li><li> Marcus Povey marks up his blog posts and profile with h-entry and h-card on <a class="external text" href="http://www.marcus-povey.co.uk/" rel="nofollow" title="http://www.marcus-povey.co.uk/">marcus-povey.co.uk</a>
-</li><li> Matthias Pfefferle marks up his blog posts, comments and profile with h-card, h-cite and h-entry on <a class="external text" href="http://notizblog.org/" rel="nofollow" title="http://notizblog.org/">notizblog.org</a>
-</li><li> Kyle Mahan marks up his profile and notes with h-card and h-entry on <a class="external text" href="http://kylewm.com/" rel="nofollow" title="http://kylewm.com/">kylewm.com</a>
-</li><li> Okinawan-lyrics marks up his posts with h-entry and h-card (<a class="external text" href="http://www.okinawan-lyrics.com/" rel="nofollow" title="http://www.okinawan-lyrics.com/">example</a>)
-</li><li> App.net marks up profile pages and permalink pages with h-entry as of 2013-08-06 (<a class="external text" href="https://alpha.app.net/voidfiles" rel="nofollow" title="https://alpha.app.net/voidfiles">example</a>)
-</li><li> The Twitter archive browser UI uses h-entry and h-card internally, unfortunately it’s not exposed as HTML in static files anywhere
-</li><li> Brett Comnes marks up his posts with h-entry and h-card (<a class="external text" href="http://bret.io/2013/06/29/getting-started-with-bower/" rel="nofollow" title="http://bret.io/2013/06/29/getting-started-with-bower/">example</a>)
-</li><li> Ben Werdmuller marks up his posts with h-card and h-entry, u-in-reply-to and u-like (<a class="external text" href="http://werd.io/view/51d5097fbed7ded0633a5956" rel="nofollow" title="http://werd.io/view/51d5097fbed7ded0633a5956">example</a>)
-</li><li> Sandeep Shetty marks his posts up with h-card and h-entry, as well as draft u-in-reply-to and experimental u-like properties (<a class="external text" href="http://sandeep.io/101" rel="nofollow" title="http://sandeep.io/101">example</a>)
-</li><li> Laurent Eschenauer marks up his posts with h-entry (<a class="external text" href="http://eschnou.com/entry/first-autonomous-flight-of-my-nodecopter-62-24992.html" rel="nofollow" title="http://eschnou.com/entry/first-autonomous-flight-of-my-nodecopter-62-24992.html">example</a>)
-</li><li> Tom Morris marks up his posts using h-entry (<a class="external text" href="http://tommorris.org/posts/8417" rel="nofollow" title="http://tommorris.org/posts/8417">example</a>)
-</li><li> Numerous newer W3C specs, e.g.
-<ul><li> <a class="external text" href="http://www.w3.org/TR/2013/CR-css3-values-20130404/" rel="nofollow" title="http://www.w3.org/TR/2013/CR-css3-values-20130404/">CSS Values and Units Module Level 3 - 2013-04-04</a>
-</li><li> <a class="external text" href="http://www.w3.org/TR/2013/CR-css3-conditional-20130404/" rel="nofollow" title="http://www.w3.org/TR/2013/CR-css3-conditional-20130404/">CSS Conditional Rules Module Level 3 - 2013-04-04</a>
-</li><li> <a class="external text" href="http://www.w3.org/TR/2013/WD-css3-page-20130314/" rel="nofollow" title="http://www.w3.org/TR/2013/WD-css3-page-20130314/">CSS Paged Media Module Level 3 - 2013-03-14</a>
-</li><li> <a class="external text" href="http://www.w3.org/TR/2013/WD-css-counter-styles-3-20130221/" rel="nofollow" title="http://www.w3.org/TR/2013/WD-css-counter-styles-3-20130221/">CSS Counter Styles Level 3 - 2013-02-21</a>
-</li></ul>
-</li><li> <a class="external text" href="http://wordpress.org/extend/themes/sempress" rel="nofollow" title="http://wordpress.org/extend/themes/sempress">SemPress</a> is a WordPress theme that supports h-card, h-feed/h-entry.
-</li><li> <a class="external text" href="http://the-pastry-box-project.net/" rel="nofollow" title="http://the-pastry-box-project.net/">The Pastry Box Project</a> use h-card and h-entry markup on their homepage and individual thoughts pages
-</li><li> Aaron Parecki uses h-entry to mark up notes, e.g. <a class="external text" href="http://aaronparecki.com/2012/230/reply/1" rel="nofollow" title="http://aaronparecki.com/2012/230/reply/1">2012/230/reply/1</a>.
-</li><li> <a class="external text" href="http://tantek.com/" rel="nofollow" title="http://tantek.com/">Tantek Çelik</a> uses h-entry on his home page, as well as h-entry on all post permalinks, e.g. <a class="external text" href="http://tantek.com/2012/243/t1/name-beats-title-modern-use-dubline-core-wrong-uf2" rel="nofollow" title="http://tantek.com/2012/243/t1/name-beats-title-modern-use-dubline-core-wrong-uf2">2012-243 post</a>, with <a href="http://microformats.org/wiki/rel-prev" title="rel-prev">rel-prev</a>/<a href="http://microformats.org/wiki/rel-next" title="rel-next">rel-next</a> (if applicable) to indicate prev/next posts
-</li><li> <a class="external text" href="http://waterpigs.co.uk/" rel="nofollow" title="http://waterpigs.co.uk/">Barnaby Walters</a> uses h-entry on all notes and articles, as well as nested within notes as reply contexts <a class="external text" href="http://waterpigs.co.uk/notes/1468/" rel="nofollow" title="http://waterpigs.co.uk/notes/1468/">example</a> and comments <a class="external text" href="http://waterpigs.co.uk/notes/1482/" rel="nofollow" title="http://waterpigs.co.uk/notes/1482/">example</a>.
-</li></ul>
-<a name="offline"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/offline"></a> offline </span></h3>
-<ul><li> spreadly marks up share permalink pages with h-entry, as well as minimal h-cards and experimental p-like properties
-</li></ul>
-<a name="Validating"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Validating"></a> Validating </span></h2>
-<ul><li> <b><a class="external text" href="http://indiewebify.me/validate-h-entry/" rel="nofollow" title="http://indiewebify.me/validate-h-entry/">indiewebify.me h-entry validator</a></b> parses <strong class="selflink">h-entry</strong> markup, finds common errors and makes suggestions for things to add, with code samples
-</li><li> <b><a class="external text" href="http://shrewdness.waterpigs.co.uk/test/" rel="nofollow" title="http://shrewdness.waterpigs.co.uk/test/">Shrewdness h-entry/h-feed validator</a></b> shows how shrewdness interprets+displays h-entries, with original source and interim formats, works for single h-entries and feed pages
-</li></ul>
-<div style="text-indent:2em;font-style:italic">Main article: <a href="http://microformats.org/wiki/validators" title="validators">validators</a></div>
+<ul><li>... add uses of h-entry you see in the wild here.</li>
+<li>ind.ie mark up their <a class="external text" href="https://ind.ie/blog" rel="nofollow">blog</a> listing and <a class="external text" href="https://ind.ie/blog/autumn-events-2014/" rel="nofollow">permalink</a> pages with h-entry</li>
+<li>David John Mead marks up his profile, blog posts and comments with h-card, h-entry and h-cite on <a class="external text" href="http://davidjohnmead.com/" rel="nofollow">davidjohnmead.com</a></li>
+<li><a href="https://microformats.org/wiki/User:Brian" title="User:Brian">Brian Suda</a> marks up his blog posts up with h-entry and h-card on <a class="external text" href="http://optional.is/required/" rel="nofollow">optional.is</a></li>
+<li>Ashton McAllen marks up his blog posts, reposts, comments and likes with h-entry, h-card and h-cite on <a class="external text" href="http://acegiak.net/" rel="nofollow">acegiak.net</a></li>
+<li>Emma Kuo marks up her blog posts and notes with h-entry and h-card on <a class="external text" href="http://notenoughneon.com/" rel="nofollow">notenoughneon.com</a></li>
+<li>Scott Jenson marks up his blog posts with h-entry and h-card on <a class="external text" href="http://jenson.org/" rel="nofollow">jenson.org</a></li>
+<li>Emily McAllen marks up her blog posts with h-entry and h-card on <a class="external text" href="http://blackwoolholiday.com/" rel="nofollow">blackwoolholiday.com</a></li>
+<li>Ryan Barrett marks up his blog posts, notes, replies and likes with h-entry and h-card on <a class="external text" href="https://snarfed.org/" rel="nofollow">snarfed.org</a></li>
+<li>Barry Frost marks up his notes with h-entry, h-card and h-cite on <a class="external text" href="http://barryfrost.com/" rel="nofollow">barryfrost.com</a></li>
+<li>Amber Case marks up her profile, blog posts, replies and notes with h-entry and h-card on <a class="external text" href="http://caseorganic.com/" rel="nofollow">caseorganic.com</a></li>
+<li>Johannes Ernst marks up his blog posts with h-entry on <a class="external text" href="http://upon2020.com/blog/" rel="nofollow">upon2020.com</a></li>
+<li>Michiel de Jong marks up his profile and notes with h-entry and h-card on <a class="external text" href="https://michielbdejong.com/" rel="nofollow">michielbdejong.com</a></li>
+<li>Mike Taylor marks up his profile and blog posts with h-card and h-entry on <a class="external text" href="https://bear.im/bearlog/" rel="nofollow">bear.im</a></li></ul>
+<ul><li>Jeena Paradies marks up his profile, blog posts, notes and comments using h-card, h-entry and h-cite on <a class="external text" href="https://jeena.net/" rel="nofollow">jeena.net</a></li>
+<li>Andy Sylvester marks up his profile, blog posts and comments using h-card and h-entry on <a class="external text" href="http://andysylvester.com/2014/03/01/howto-setting-up-the-selfoss-feed-reader-with-microformats-support/" rel="nofollow">andysylvester.com</a> (note: as of 2014-03-13 using h-entry for comments instead of correct h-cite --<a href="https://microformats.org/wiki/User:Barnabywalters" title="User:Barnabywalters">bw</a> 14:44, 13 March 2014 (UTC))</li>
+<li>Chloe Weil marks up her blog posts with h-entry on <a class="external text" href="http://chloeweil.com/blog" rel="nofollow">chloeweil.com</a></li>
+<li>Christophe Ducamp marks up his blog posts and profile with h-entry and h-card on <a class="external text" href="http://christopheducamp.com/" rel="nofollow">christopheducamp.com</a></li>
+<li>Glenn Jones marks up his blog posts, notes, replies, profile and comments with h-entry, h-card and h-cite on <a class="external text" href="http://glennjones.net/" rel="nofollow">glennjones.net</a></li>
+<li>Marcus Povey marks up his blog posts and profile with h-entry and h-card on <a class="external text" href="http://www.marcus-povey.co.uk/" rel="nofollow">marcus-povey.co.uk</a></li>
+<li>Matthias Pfefferle marks up his blog posts, comments and profile with h-card, h-cite and h-entry on <a class="external text" href="http://notizblog.org/" rel="nofollow">notizblog.org</a></li>
+<li>Okinawan-lyrics marks up his posts with h-entry and h-card (<a class="external text" href="http://www.okinawan-lyrics.com/" rel="nofollow">example</a>)</li>
+<li>App.net marks up profile pages and permalink pages with h-entry as of 2013-08-06 (<a class="external text" href="https://alpha.app.net/voidfiles" rel="nofollow">example</a>)</li>
+<li>The Twitter archive browser UI uses h-entry and h-card internally, unfortunately it’s not exposed as HTML in static files anywhere</li>
+<li>Brett Comnes marks up his posts with h-entry and h-card (<a class="external text" href="http://bret.io/2013/06/29/getting-started-with-bower/" rel="nofollow">example</a>)</li>
+<li>Ben Werdmuller marks up his posts with h-card and h-entry, u-in-reply-to and u-like (<a class="external text" href="http://werd.io/view/51d5097fbed7ded0633a5956" rel="nofollow">example</a>)</li>
+<li>Sandeep Shetty marks his posts up with h-card and h-entry, as well as draft u-in-reply-to and experimental u-like properties (<a class="external text" href="http://sandeep.io/101" rel="nofollow">example</a>)</li>
+<li>Laurent Eschenauer marks up his posts with h-entry (<a class="external text" href="http://eschnou.com/entry/first-autonomous-flight-of-my-nodecopter-62-24992.html" rel="nofollow">example</a>)</li>
+<li>Tom Morris marks up his posts using h-entry (<a class="external text" href="http://tommorris.org/posts/8417" rel="nofollow">example</a>)</li>
+<li>Numerous newer W3C specs, e.g.
+<ul><li><a class="external text" href="http://www.w3.org/TR/2013/CR-css3-values-20130404/" rel="nofollow">CSS Values and Units Module Level 3 - 2013-04-04</a></li>
+<li><a class="external text" href="http://www.w3.org/TR/2013/CR-css3-conditional-20130404/" rel="nofollow">CSS Conditional Rules Module Level 3 - 2013-04-04</a></li>
+<li><a class="external text" href="http://www.w3.org/TR/2013/WD-css3-page-20130314/" rel="nofollow">CSS Paged Media Module Level 3 - 2013-03-14</a></li>
+<li><a class="external text" href="http://www.w3.org/TR/2013/WD-css-counter-styles-3-20130221/" rel="nofollow">CSS Counter Styles Level 3 - 2013-02-21</a></li></ul></li>
+<li><a class="external text" href="http://wordpress.org/extend/themes/sempress" rel="nofollow">SemPress</a> is a WordPress theme that supports h-card, h-feed/h-entry.</li>
+<li><a class="external text" href="http://the-pastry-box-project.net/" rel="nofollow">The Pastry Box Project</a> use h-card and h-entry markup on their homepage and individual thoughts pages</li>
+<li>Aaron Parecki uses h-entry to mark up notes, e.g. <a class="external text" href="http://aaronparecki.com/2012/230/reply/1" rel="nofollow">2012/230/reply/1</a>.</li>
+<li><a class="external text" href="http://tantek.com/" rel="nofollow">Tantek Çelik</a> uses h-entry on his home page, as well as h-entry on all post permalinks, e.g. <a class="external text" href="http://tantek.com/2012/243/t1/name-beats-title-modern-use-dubline-core-wrong-uf2" rel="nofollow">2012-243 post</a>, with <a href="https://microformats.org/wiki/rel-prev" title="rel-prev">rel-prev</a>/<a href="https://microformats.org/wiki/rel-next" title="rel-next">rel-next</a> (if applicable) to indicate prev/next posts</li>
+<li><a class="external text" href="http://waterpigs.co.uk/" rel="nofollow">Barnaby Walters</a> uses h-entry on all notes and articles, as well as nested within notes as reply contexts <a class="external text" href="http://waterpigs.co.uk/notes/1468/" rel="nofollow">example</a> and comments <a class="external text" href="http://waterpigs.co.uk/notes/1482/" rel="nofollow">example</a>.</li></ul>
+<h3><span class="mw-headline" id="offline"><a class="dashAnchor" name="//apple_ref/cpp/Section/offline"></a>offline</span></h3>
+<ul><li>Erin Jo Ritchey marked up her profile, posts and comments using h-card, h-entry and h-cite with idno on http://erinjo.is/</li>
+<li>Kyle Mahan marked up his profile and notes with h-card and h-entry on http://kylewm.com/</li>
+<li>spreadly marks up share permalink pages with h-entry, as well as minimal h-cards and experimental p-like properties</li></ul>
+<h2><span class="mw-headline" id="Validating"><a class="dashAnchor" name="//apple_ref/cpp/Section/Validating"></a>Validating</span></h2>
+<ul><li><b><a class="external text" href="http://indiewebify.me/validate-h-entry/" rel="nofollow">indiewebify.me h-entry validator</a></b> parses <a class="mw-selflink selflink">h-entry</a> markup, finds common errors and makes suggestions for things to add, with code samples</li>
+<li><b><a class="external text" href="http://shrewdness.waterpigs.co.uk/test/" rel="nofollow">Shrewdness h-entry/h-feed validator</a></b> shows how shrewdness interprets+displays h-entries, with original source and interim formats, works for single h-entries and feed pages</li></ul>
+<div style="text-indent:2em;font-style:italic">Main article: <a href="https://microformats.org/wiki/validators" title="validators">validators</a></div>
 <p>Test and validate <a href="microformats2.html" title="microformats2">microformats2</a> markup in general with: 
 </p>
-<ul><li> <a class="external free" href="https://pin13.net/mf2/" rel="nofollow" title="https://pin13.net/mf2/">https://pin13.net/mf2/</a> - enter your markup directly
-</li><li> <a class="external free" href="https://pin13.net/" rel="nofollow" title="https://pin13.net/">https://pin13.net/</a> - enter a URL to a page to test where it says "Microformats Parser"
-</li></ul>
-<a name="Implementations"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Implementations"></a> Implementations </span></h2>
+<ul><li><a class="external free" href="https://pin13.net/mf2/" rel="nofollow">https://pin13.net/mf2/</a> - enter your markup directly</li>
+<li><a class="external free" href="https://pin13.net/" rel="nofollow">https://pin13.net/</a> - enter a URL to a page to test where it says "Microformats Parser"</li></ul>
+<h2><span class="mw-headline" id="Implementations"><a class="dashAnchor" name="//apple_ref/cpp/Section/Implementations"></a>Implementations</span></h2>
 <p>Software implementations that publish or consume h-entry, including themes, plugins, or extensions:
-</p><p>(This section is a stub that needs expansion! In practice, nearly every CMS on every <a class="external text" href="https://indieweb.org/" rel="nofollow" title="https://indieweb.org/">indie web</a> site supports publishing h-entry by default.)
+</p><p>(This section is a stub that needs expansion! In practice, nearly every CMS on every <a class="external text" href="https://indieweb.org/" rel="nofollow">indie web</a> site supports publishing h-entry by default.)
 </p><p>When adding an implementation, please provide and link to its home page and open source repo if any.
 </p>
-<ul><li> <a class="external text" href="https://gnu.io/social/" rel="nofollow" title="https://gnu.io/social/">GNUsocial</a> <a class="external text" href="https://git.gnu.io/gnu/gnu-social/" rel="nofollow" title="https://git.gnu.io/gnu/gnu-social/">source code</a>
-</li><li> <a class="external text" href="https://hubzilla.org/hubzilla/" rel="nofollow" title="https://hubzilla.org/hubzilla/">Hubzilla</a> <a class="external text" href="https://github.org/redmatrix/hubzilla" rel="nofollow" title="https://github.org/redmatrix/hubzilla">source code</a>
-</li><li> <a class="external text" href="http://friendica.com/" rel="nofollow" title="http://friendica.com/">Friendica</a> <a class="external text" href="https://github.org/friendica/friendica" rel="nofollow" title="https://github.org/friendica/friendica">source code</a>
-</li><li> <a class="external text" href="http://github.com/dissolve/inkblot" rel="nofollow" title="http://github.com/dissolve/inkblot">InkBlot</a>
-</li><li> ...
-</li></ul>
-<a name="Backward_Compatibility"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Backward%20Compatibility"></a> Backward Compatibility </span></h2>
-<a name="Publisher_Compatibility"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Publisher%20Compatibility"></a> Publisher Compatibility </span></h3>
-<p>For backward compatibility with legacy <a class="mw-redirect" href="http://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> consuming implementations, use <a class="mw-redirect" href="http://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> classnames (or rel values) in addition to the more future-proof h-entry properties, for example:
+<ul><li><a class="external text" href="https://gnu.io/social/" rel="nofollow">GNUsocial</a> <a class="external text" href="https://git.gnu.io/gnu/gnu-social/" rel="nofollow">source code</a></li>
+<li><a class="external text" href="https://hubzilla.org/hubzilla/" rel="nofollow">Hubzilla</a> <a class="external text" href="https://github.org/redmatrix/hubzilla" rel="nofollow">source code</a></li>
+<li><a class="external text" href="http://friendica.com/" rel="nofollow">Friendica</a> <a class="external text" href="https://github.org/friendica/friendica" rel="nofollow">source code</a></li>
+<li><a class="external text" href="http://github.com/dissolve/inkblot" rel="nofollow">InkBlot</a></li>
+<li>...</li></ul>
+<h2><span class="mw-headline" id="Backward_Compatibility"><a class="dashAnchor" name="//apple_ref/cpp/Section/Backward%20Compatibility"></a>Backward Compatibility</span></h2>
+<h3><span class="mw-headline" id="Publisher_Compatibility"><a class="dashAnchor" name="//apple_ref/cpp/Section/Publisher%20Compatibility"></a>Publisher Compatibility</span></h3>
+<p>For backward compatibility with legacy <a class="mw-redirect" href="https://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> consuming implementations, use <a class="mw-redirect" href="https://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> classnames (or rel values) in addition to the more future-proof h-entry properties, for example:
 </p>
-<div dir="ltr" style="text-align: left;"><pre class="source-html4strict"><span class="sc2"><span class="kw2">&lt;div</span> <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"h-entry hentry"</span><span class="kw2">&gt;</span></span>
-  <span class="sc2"><span class="kw2">&lt;h1</span> <span class="kw3">class</span><span class="sy0">=</span><span class="st0">"p-name entry-title"</span><span class="kw2">&gt;</span></span>My great blog post<span class="sc2"><span class="kw2">&lt;/h1&gt;</span></span>
-<span class="sc2"><span class="kw2">&lt;/div&gt;</span></span></pre></div>
-<p>The list of equivalent <a class="mw-redirect" href="http://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> classnames and rel values is provided below.
+<div class="mw-highlight mw-highlight-lang-html mw-content-ltr" dir="ltr"><pre><span></span><span class="p">&lt;</span><span class="nt">article</span> <span class="na">class</span><span class="o">=</span><span class="s">"h-entry hentry"</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">h1</span> <span class="na">class</span><span class="o">=</span><span class="s">"p-name entry-title"</span><span class="p">&gt;</span>A Tale Of Two Tags<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">address</span> <span class="na">class</span><span class="o">=</span><span class="s">"p-author author h-card vcard"</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"https://chandra.example.com/"</span> <span class="na">class</span><span class="o">=</span><span class="s">"u-url url p-name fn"</span> <span class="na">rel</span><span class="o">=</span><span class="s">"author"</span><span class="p">&gt;</span>Chandra<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">address</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">time</span> <span class="na">class</span><span class="o">=</span><span class="s">"dt-published published"</span> <span class="na">datetime</span><span class="o">=</span><span class="s">"2012-06-20T08:34:46-07:00"</span><span class="p">&gt;</span>June 20, 2012<span class="p">&lt;/</span><span class="nt">time</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"e-content entry-content"</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>It was the best of visible tags, it was the alternative invisible tags.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>The a tag is perhaps the best of HTML, yet its corresponding invisible link tag has uses too.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"/category/uncategorized/"</span> <span class="na">rel</span><span class="o">=</span><span class="s">"category tag"</span> <span class="na">class</span><span class="o">=</span><span class="s">"p-category"</span><span class="p">&gt;</span>General<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">article</span><span class="p">&gt;</span>
+</pre></div>
+<div style="text-indent:2em;font-weight:bold;padding:1em;background:#FFFFCC">ℹ️ Note: Note: you may use any valid HTML5 elements. The <code>article h1 address time</code> elements are used in the example as semantically richer suggestions, however in general <code>div span</code> work fine too. The <code>time</code> element is special though in that its <code>datetime</code> attribute provides a more author/user friendly way of separating a machine readable ISO8601 datetime from a human readable summary.
+</div>
+<p>The list of equivalent <a class="mw-redirect" href="https://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> classnames and rel values is provided below.
 </p>
-<a name="Parser_Compatibility"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Parser%20Compatibility"></a> Parser Compatibility </span></h3>
+<h3><span class="mw-headline" id="Parser_Compatibility"><a class="dashAnchor" name="//apple_ref/cpp/Section/Parser%20Compatibility"></a>Parser Compatibility</span></h3>
 <p>Microformats parsers <em class="RFC2119" style="text-transform: lowercase; font-style: italic;" title="SHOULD in RFC 2119 context">SHOULD</em> detect classic properties only if a classic root class name is found and parse them as microformats2 properties. 
 </p><p>If an "h-entry" is found, don't look for an "hentry" on the same element.
 </p><p>Compat root class name: <code id="hentry">hentry</code><br/>
 Properties: (parsed as <b>p-</b> plain text unless otherwise specified):
 </p>
-<ul><li> <code>entry-title</code> - parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-name"></a>p-name</code></b>
-</li><li> <code>entry-summary</code> - parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-summary"></a>p-summary</code></b>
-</li><li> <code>entry-content</code> - parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/e-content"></a>e-content</code></b>
-</li><li> <code>published</code> - parse as <b>dt-</b>
-</li><li> <code>updated</code> - parse as <b>dt-</b>
-</li><li> <code>author</code> - including compat root <code>vcard</code> in the absence of <code><a class="dashAnchor" name="//apple_ref/cpp/Object/h-card"></a>h-card</code>
-</li><li> <code>category</code>
-</li><li> <code>rel=bookmark</code> - parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-url"></a>u-url</code></b>. While not a class name nor typical microformats property, rel=bookmark was the only way to indicate an hentry permalink. Thus parsers should look for rel=bookmark hyperlinks inside an hentry, and take their "href" value as a value for a <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-url"></a>u-url</code></b> property, including handling any relative URL resolution.
-</li><li> <code>rel=tag</code> - parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-category"></a>p-category</code></b>. While not a class name nor typical microformats property, rel=tag was the typical way to tag an hentry. Thus parsers should look for rel=tag hyperlinks inside an hentry, and take the last path segment of their "href" value as a value for a <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/p-category"></a>p-category</code></b> property.
-</li></ul>
-<p>Proposed: (<a class="external text" href="https://github.com/microformats/h-entry/issues/7" rel="nofollow" title="https://github.com/microformats/h-entry/issues/7">follow-up in issue #7</a>)
+<ul><li><code>entry-title</code> - parse as <b><code>p-name</code></b></li>
+<li><code>entry-summary</code> - parse as <b><code>p-summary</code></b></li>
+<li><code>entry-content</code> - parse as <b><code>e-content</code></b></li>
+<li><code>published</code> - parse as <b>dt-</b></li>
+<li><code>updated</code> - parse as <b>dt-</b></li>
+<li><code>author</code> - including compat root <code>vcard</code> in the absence of <code>h-card</code></li>
+<li><code>category</code></li>
+<li><code>rel=bookmark</code> - parse as <b><code>u-url</code></b>. While not a class name nor typical microformats property, rel=bookmark was the only way to indicate an hentry permalink. Thus parsers should look for rel=bookmark hyperlinks inside an hentry, and take their "href" value as a value for a <b><code>u-url</code></b> property, including handling any relative URL resolution.</li>
+<li><code>rel=tag</code> - parse as <b><code>p-category</code></b>. While not a class name nor typical microformats property, rel=tag was the typical way to tag an hentry. Thus parsers should look for rel=tag hyperlinks inside an hentry, and take the last path segment of their "href" value as a value for a <b><code>p-category</code></b> property.</li></ul>
+<p>Proposed: (<a class="external text" href="https://github.com/microformats/h-entry/issues/7" rel="nofollow">follow-up in issue #7</a>)
 </p>
-<ul><li> <code>time.entry-date[datetime]</code> - in the absence of <code>published</code>, parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/dt-published"></a>dt-published</code></b>. parse for the first <code>&lt;time&gt;</code> element with class name of <code>entry-date</code> and non-empty <code>datetime</code> attribute inside an hentry, if there is no <code>published</code> property, use that time element's <code>datetime</code> attribute value for the <code><a class="dashAnchor" name="//apple_ref/cpp/Property/dt-published"></a>dt-published</code> property. Evidence: default WordPress themes 2011-2014(<a class="external autonumber" href="https://wp-themes.com/twentyeleven/" rel="nofollow" title="https://wp-themes.com/twentyeleven/">[1]</a><a class="external autonumber" href="https://wp-themes.com/twentytwelve/" rel="nofollow" title="https://wp-themes.com/twentytwelve/">[2]</a><a class="external autonumber" href="https://wp-themes.com/twentythirteen/" rel="nofollow" title="https://wp-themes.com/twentythirteen/">[3]</a><a class="external autonumber" href="https://wp-themes.com/twentyfourteen/" rel="nofollow" title="https://wp-themes.com/twentyfourteen/">[4]</a>).
-</li><li> <code>rel=author</code> - in the absence of <code>author</code>, parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-author"></a>u-author</code></b>. While not a class name nor typical microformats property, rel=author was commonly used to link to an author's URL. Thus parsers should look for rel=author hyperlinks inside an hentry (or even on the same page, preceding the hentry), use the absolute version of it as a value for the <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-author"></a>u-author</code></b> property if there is no "author" property. (citations to "hentry" examples in the wild that <em>depend</em> on rel=author needed to accepted this proposal. Note: default WordPress themes twentyeleven, twentytwelve, twentythirteen, twentyfourteen all use rel=author but only inside class="author vcard", and thus rel=author can be ignored since authorship is already picked up by existing <code>author</code> backcompat parsing.)
-</li></ul>
-<a name="Compat_FAQ"></a><h3> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Compat%20FAQ"></a> Compat FAQ </span></h3>
-<a name="What_about_rel_bookmark"></a><h4> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/What%20about%20rel%20bookmark"></a> What about rel bookmark </span></h4>
-<p>Also asked as: <i>Why use an h-entry u-url u-uid for permalinks when I have <a class="mw-redirect" href="http://microformats.org/wiki/rel-bookmark" title="rel-bookmark">rel=bookmark</a>?</i>
+<ul><li><code>time.entry-date[datetime]</code> - in the absence of <code>published</code>, parse as <b><code>dt-published</code></b>. parse for the first <code>&lt;time&gt;</code> element with class name of <code>entry-date</code> and non-empty <code>datetime</code> attribute inside an hentry, if there is no <code>published</code> property, use that time element's <code>datetime</code> attribute value for the <code>dt-published</code> property. Evidence: default WordPress themes 2011-2014(<a class="external autonumber" href="https://wp-themes.com/twentyeleven/" rel="nofollow">[1]</a><a class="external autonumber" href="https://wp-themes.com/twentytwelve/" rel="nofollow">[2]</a><a class="external autonumber" href="https://wp-themes.com/twentythirteen/" rel="nofollow">[3]</a><a class="external autonumber" href="https://wp-themes.com/twentyfourteen/" rel="nofollow">[4]</a>).</li>
+<li><code>rel=author</code> - in the absence of <code>author</code>, parse as <b><code><a class="dashAnchor" name="//apple_ref/cpp/Property/u-author"></a>u-author</code></b>. While not a class name nor typical microformats property, rel=author was commonly used to link to an author's URL. Thus parsers should look for rel=author hyperlinks inside an hentry (or even on the same page, preceding the hentry), use the absolute version of it as a value for the <b><code>u-author</code></b> property if there is no "author" property. (citations to "hentry" examples in the wild that <em>depend</em> on rel=author needed to accepted this proposal. Note: default WordPress themes twentyeleven, twentytwelve, twentythirteen, twentyfourteen all use rel=author but only inside class="author vcard", and thus rel=author can be ignored since authorship is already picked up by existing <code>author</code> backcompat parsing.)</li></ul>
+<h3><span class="mw-headline" id="Compat_FAQ"><a class="dashAnchor" name="//apple_ref/cpp/Section/Compat%20FAQ"></a>Compat FAQ</span></h3>
+<h4><span class="mw-headline" id="What_about_rel_bookmark"><a class="dashAnchor" name="//apple_ref/cpp/Section/What%20about%20rel%20bookmark"></a>What about rel bookmark</span></h4>
+<p>Also asked as: <i>Why use an h-entry u-url u-uid for permalinks when I have <a class="mw-redirect" href="https://microformats.org/wiki/rel-bookmark" title="rel-bookmark">rel=bookmark</a>?</i>
 </p><p>A: tl;dr: use <code>class="u-url u-uid"</code> instead of <code>rel=bookmark</code> for post permalinks because it's simpler (fewer attributes), and works better across contexts (permalink page, recent posts on home page, collection of posts on archive pages).
-</p><p>rel=bookmark was the old <a class="mw-redirect" href="http://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> way of marking up permalinks. Since then two factors have contributed to reducing use of rel inside microformats:
+</p><p>rel=bookmark was the old <a class="mw-redirect" href="https://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> way of marking up permalinks. Since then two factors have contributed to reducing use of rel inside microformats:
 </p>
-<ul><li> rel by typically* document scoped in <a class="mw-redirect" href="http://microformats.org/wiki/HTML5" title="HTML5">HTML5</a> - thus making it inappropriate for use in microformats that are aggregated, e.g. a collection of posts on a home page or in monthly archives.
-</li><li> it is easier to always use class names for properties. When formats use two (or more!) attributes in HTML to specify properties, confusion results in lower data quality (of the markup and thus the stuff that is marked up). Thus per the microformats <a class="mw-redirect" href="http://microformats.org/wiki/principle" title="principle">principle</a> of <a class="mw-redirect" href="http://microformats.org/wiki/simplicity" title="simplicity">simplicity</a>, in <a href="microformats2.html" title="microformats2">microformats2</a> we only use class names for properties.
-</li></ul>
-<p>* even though rel=bookmark in particular is article-element / sectioning scoped in HTML5<a class="external autonumber" href="http://www.whatwg.org/specs/web-apps/current-work/multipage/links.html#link-type-bookmark" rel="nofollow" title="http://www.whatwg.org/specs/web-apps/current-work/multipage/links.html#link-type-bookmark">[5]</a>, it's a detail that typical authors are not going to remember, and thus it's not good to depend on it for any kind of format.
+<ul><li>rel by typically* document scoped in <a class="mw-redirect" href="https://microformats.org/wiki/HTML5" title="HTML5">HTML5</a> - thus making it inappropriate for use in microformats that are aggregated, e.g. a collection of posts on a home page or in monthly archives.</li>
+<li>it is easier to always use class names for properties. When formats use two (or more!) attributes in HTML to specify properties, confusion results in lower data quality (of the markup and thus the stuff that is marked up). Thus per the microformats <a class="mw-redirect" href="https://microformats.org/wiki/principle" title="principle">principle</a> of <a class="mw-redirect" href="https://microformats.org/wiki/simplicity" title="simplicity">simplicity</a>, in <a href="microformats2.html" title="microformats2">microformats2</a> we only use class names for properties.</li></ul>
+<p>* even though rel=bookmark in particular is article-element / sectioning scoped in HTML5<a class="external autonumber" href="http://www.whatwg.org/specs/web-apps/current-work/multipage/links.html#link-type-bookmark" rel="nofollow">[5]</a>, it's a detail that typical authors are not going to remember, and thus it's not good to depend on it for any kind of format.
 </p>
-<a name="Why_rename_entry-title_entry-summary_entry-content"></a><h4> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Why%20rename%20entry-title%20entry-summary%20entry-content"></a> Why rename entry-title entry-summary entry-content </span></h4>
-<p>The <code>entry-*</code> classnames in classic <a class="mw-redirect" href="http://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> were prefixed as such due to concerns about vocabulary overlap with the title (as in job title, completely separate semantic) property in <a class="mw-redirect" href="http://microformats.org/wiki/hCard" title="hCard">hCard</a> and the summary property in <a class="mw-redirect" href="http://microformats.org/wiki/hCalendar" title="hCalendar">hCalendar</a> (see: <a href="http://microformats.org/wiki/hatom-faq#Could_hAtom_instead_use_title_content_and_summary" title="hatom-faq">hAtom FAQ</a>).
-</p><p>Following the <a class="mw-redirect" href="http://microformats.org/wiki/simplicity" title="simplicity">simplicity</a> principle, in microformats2, the aforementioned vagueness of <b>title</b> is dealt with by removing it. As <b>name</b> is now used consistently across all vocabularies as the property which “names” the microformat, it makes sense to use it to mark up the name of a post.
+<h4><span class="mw-headline" id="Why_rename_entry-title_entry-summary_entry-content"><a class="dashAnchor" name="//apple_ref/cpp/Section/Why%20rename%20entry-title%20entry-summary%20entry-content"></a>Why rename entry-title entry-summary entry-content</span></h4>
+<p>The <code>entry-*</code> classnames in classic <a class="mw-redirect" href="https://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> were prefixed as such due to concerns about vocabulary overlap with the title (as in job title, completely separate semantic) property in <a class="mw-redirect" href="https://microformats.org/wiki/hCard" title="hCard">hCard</a> and the summary property in <a class="mw-redirect" href="https://microformats.org/wiki/hCalendar" title="hCalendar">hCalendar</a> (see: <a href="https://microformats.org/wiki/hatom-faq#Could_hAtom_instead_use_title_content_and_summary" title="hatom-faq">hAtom FAQ</a>).
+</p><p>Following the <a class="mw-redirect" href="https://microformats.org/wiki/simplicity" title="simplicity">simplicity</a> principle, in microformats2, the aforementioned vagueness of <b>title</b> is dealt with by removing it. As <b>name</b> is now used consistently across all vocabularies as the property which “names” the microformat, it makes sense to use it to mark up the name of a post.
 </p><p>Likewise, adding entry- to <b>summary</b> doesn’t add any useful information, and in practice there have been no problems with blog post summaries overlapping with entry summaries, so it makes sense to simplify to <b>summary</b>. The same applies to <b>entry-content</b> simplified to <b>content</b>.
-</p><p>See also: <a class="external text" href="http://krijnhoetmer.nl/irc-logs/microformats/20120830#l-128" rel="nofollow" title="http://krijnhoetmer.nl/irc-logs/microformats/20120830#l-128">2012-08-30 IRC conversation</a>.
+</p><p>See also: <a class="external text" href="http://krijnhoetmer.nl/irc-logs/microformats/20120830#l-128" rel="nofollow">2012-08-30 IRC conversation</a>.
 </p>
-<a name="Related_Work"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Related%20Work"></a> Related Work </span></h2>
+<h2><span class="mw-headline" id="Related_Work"><a class="dashAnchor" name="//apple_ref/cpp/Section/Related%20Work"></a>Related Work</span></h2>
 <p>Work that re-uses or builds upon h-entry:
 </p>
-<ul><li> <a class="external text" href="https://mailpile.pagekite.me:8080/p/Open_Message_Format" rel="nofollow" title="https://mailpile.pagekite.me:8080/p/Open_Message_Format">Mailpile Open Message Format</a> is using h-entry with structured properties, e.g. p-author h-card.
-</li></ul>
-<a name="Background"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/Background"></a> Background </span></h2>
-<p>This work is based on the existing <a class="mw-redirect" href="http://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> microformat, and extensive selfdogfooding in the <a class="external text" href="http://indiewebcamp.com/" rel="nofollow" title="http://indiewebcamp.com">indie web camp</a> community.
+<ul><li><a class="external text" href="https://mailpile.pagekite.me:8080/p/Open_Message_Format" rel="nofollow">Mailpile Open Message Format</a> is using h-entry with structured properties, e.g. p-author h-card.</li></ul>
+<h2><span class="mw-headline" id="Background"><a class="dashAnchor" name="//apple_ref/cpp/Section/Background"></a>Background</span></h2>
+<p>This work is based on the existing <a class="mw-redirect" href="https://microformats.org/wiki/hAtom" title="hAtom">hAtom</a> microformat, and extensive selfdogfooding in the <a class="external text" href="http://indiewebcamp.com/" rel="nofollow">indie web camp</a> community.
 </p>
-<a name="change_control"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/change%20control"></a> change control </span></h2>
+<h2><span class="mw-headline" id="change_control"><a class="dashAnchor" name="//apple_ref/cpp/Section/change%20control"></a>change control</span></h2>
 <p>Minor editorial changes (e.g. fixing minor typos or punctuation) that do not change and preferably clarify the structure and existing intended meaning may be done by anyone without filing issues, requiring only a sufficient "Summary" description field entry for the edit. More than minor but still purely editorial changes may be made by an editor. Anyone may question such editorial changes by undoing corresponding edits without filing an issue. Any further reversion or iteration on such an editorial change must be done by filing an issue.
-</p><p>For the stable features of this document, substantive issue filing, resolution, and edits may be done by filing an <a href="http://microformats.org/wiki/h-entry-issues" title="h-entry-issues">issue</a> and discussing them on the issue and on #microformats <a class="mw-redirect" href="http://microformats.org/wiki/IRC" title="IRC">IRC</a> with a link to the issue.
-</p><p>Because this is primarily a vocabulary specification, very few issues beyond the list of vocabulary have filed or required any lengthy discussion. If such a non-trivial issue arises in the future, use the <a href="microformats2-parsing.html#change_control" title="microformats2-parsing">microformats2-parsing change control process</a> to resolve them.
+</p><p>For the stable features of this document, substantive issue filing, resolution, and edits may be done by filing an <a href="https://microformats.org/wiki/h-entry-issues" title="h-entry-issues">issue</a> and discussing them on the issue and on #microformats <a class="mw-redirect" href="https://microformats.org/wiki/IRC" title="IRC">IRC</a> with a link to the issue.
+</p><p>Because this is primarily a vocabulary specification, very few issues beyond the list of vocabulary have been filed or required any lengthy discussion. If such a non-trivial issue arises in the future, use the <a href="microformats2-parsing.html#change_control" title="microformats2-parsing">microformats2-parsing change control process</a> to resolve them.
 </p><p>In general, non-vocabulary related features or requirements should be avoided in this specification, e.g. changes to microformats2 syntax must be proposed as <a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a> changes using the <a href="microformats2-parsing.html#change_control" title="microformats2-parsing">microformats2-parsing change control process</a>.
-</p><p>Beyond that, the following requirements must be met for adding or moving features (e.g. properties and values) to proposed, draft, or stable:
+</p><p>Beyond that, the following requirements must be met for adding or moving features (e.g. properties and values) to proposed, draft, or stable. File an issue to collect necessary citations for the requirements for each property being proposed or upgraded, explain how citations fulfill the requirements for the phase(s), get consensus on both (resolve any implementer objections) in the issue.
 </p>
-<dl><dt>Proposed
-</dt><dd><a href="#Proposed_Additions" title="">Proposed features</a> must provide documentation of what specific real world use-cases they are solving, preferably with a link to a step-by-step user scenario, e.g. demonstratable using existing non-standard / single-site / single-implementation tools.
-</dd><dt>Draft
-</dt><dd><a href="#Draft_Properties" title="">Draft properties</a> must in addition be published and consumed in the wild on the public web, demonstrate solving the use case for which they were proposed, and should provide citations of real world public web sites publishing and (other sites) consuming them, interoperably.
-</dd><dt>Stable
-</dt><dd>Stable features (e.g. <a href="#Core_Properties" title="">Core Properties</a>) must in addition be published and consumed in the wild on multiple sites by multiple implementations (3+ different sites and implementations for publishing and  consuming). When a draft property reaches a critical mass of deployment by numerous sites and implementations (far beyond 3+), due to network effects and backward compatibility considerations it effectively becomes stable, since it becomes increasingly difficult to change it in any way and have so many sites and implementations also change.
-</dd></dl>
-<p>For creating an entirely new vocabulary, and more details about how to research existing values, properties, document examples in the wild, etc., see the microformats <a href="http://microformats.org/wiki/process" title="process">process</a>.
+<dl><dt>Proposed</dt>
+<dd><a href="#Proposed_Additions">Proposed features</a> must provide documentation of what specific real world use-cases they are solving, preferably with a link to a step-by-step user scenario, e.g. demonstratable using existing non-standard / single-site / single-implementation tools.</dd>
+<dt>Draft</dt>
+<dd><a href="#Draft_Properties">Draft properties</a> must in addition be published and consumed in the wild on the public web, demonstrate solving the use case for which they were proposed, and should provide citations of real world public web sites publishing and (other sites) consuming them, interoperably.</dd>
+<dt>Stable</dt>
+<dd>Stable features (e.g. <a href="#Core_Properties">Core Properties</a>) must in addition be published and consumed in the wild on multiple sites by multiple implementations (3+ different sites and implementations for publishing and  consuming). When a draft property reaches a critical mass of deployment by numerous sites and implementations (far beyond 3+), due to network effects and backward compatibility considerations it effectively becomes stable, since it becomes increasingly difficult to change it in any way and have so many sites and implementations also change.</dd></dl>
+<p>For creating an entirely new vocabulary, and more details about how to research existing values, properties, document examples in the wild, etc., see the microformats <a href="https://microformats.org/wiki/process" title="process">process</a>.
 </p>
-<a name="See_Also"></a><h2> <span class="mw-headline"><a class="dashAnchor" name="//apple_ref/cpp/Section/See%20Also"></a> See Also </span></h2>
-<ul><li> <a href="h-feed.html" title="h-feed">h-feed</a>
-</li><li> <a href="microformats2.html" title="microformats2">microformats2</a>
-</li><li> <a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a>
-</li><li> <a href="h-geo.html" title="h-geo">h-geo</a>
-</li><li> <a class="mw-redirect" href="http://microformats.org/wiki/hCard" title="hCard">hCard</a>
-</li></ul>
-
+<h2><span class="mw-headline" id="See_Also"><a class="dashAnchor" name="//apple_ref/cpp/Section/See%20Also"></a>See Also</span></h2>
+<ul><li><a href="h-feed.html" title="h-feed">h-feed</a></li>
+<li><a href="microformats2.html" title="microformats2">microformats2</a></li>
+<li><a href="microformats2-parsing.html" title="microformats2-parsing">microformats2-parsing</a></li>
+<li><a href="h-geo.html" title="h-geo">h-geo</a></li>
+<li><a class="mw-redirect" href="https://microformats.org/wiki/hCard" title="hCard">hCard</a></li></ul>
 <!-- 
 NewPP limit report
-Preprocessor node count: 179/1000000
-Post-expand include size: 914/2097152 bytes
-Template argument size: 10/2097152 bytes
+Cached time: 20261106180312
+Cache expiry: 3600
+Reduced expiry: true
+Complications: []
+CPU time usage: 0.052 seconds
+Real time usage: 0.385 seconds
+Preprocessor visited node count: 257/1000000
+Post‐expand include size: 1459/2097152 bytes
+Template argument size: 434/2097152 bytes
+Highest expansion depth: 4/100
 Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 11263/5000000 bytes
 -->
-<div class="printfooter">
-Retrieved from "<a href="h-entry.html">http://microformats.org/wiki/h-entry</a>"</div>
-		</div>	
-		
-			        <h2>Categories</h2>
-		    <div id="category-links">
-		        <ul>
-		        		            <li><a href="http://microformats.org/wiki/Category:Specifications" rel="tag">
-		                Specifications		            </a></li>
-		        		        </ul>
-		    </div>		        
-				
-                    
-        
-        
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  340.159      1 -total
+  0.68%    2.304      1 Template:note
+  0.28%    0.958      1 Template:h-spec-section-validating
+  0.20%    0.672      1 Template:cc0-owfa-license
+  0.10%    0.350      1 Template:main
+  0.10%    0.346      1 Template:should
+-->
 
+<!-- Saved in parser cache with key wiki:pcache:idhash:9081-0!canonical and timestamp 20261106180312 and revision id 70830. Serialized with JSON.
+ -->
+</div>
+<div class="printfooter">Retrieved from "<a dir="ltr" href="http://microformats.org/wiki/index.php?title=h-entry&amp;oldid=70830">http://microformats.org/wiki/index.php?title=h-entry&amp;oldid=70830</a>"</div></div>
+		<div class="catlinks" data-mw="interface" id="catlinks"><div class="mw-normal-catlinks" id="mw-normal-catlinks"><a href="https://microformats.org/wiki/Special:Categories" title="Special:Categories">Category</a>: <ul><li><a href="https://microformats.org/wiki/Category:Specifications" title="Category:Specifications">Specifications</a></li></ul></div></div>
 	</div>
-	
-<!-- end of the sidebar -->
-
-<div id="footer">
-
-
-    <address class="vcard">
-        The content of this wiki is the combined effort of the
-        <a class="fn org url" href="http://microformats.org/">
-            microformats community
-        </a>.
-    </address>
-
-	<ul>
-    				<li id="about"><a href="http://microformats.org/wiki/Microformats_Wiki:About" title="Microformats Wiki:About">About Microformats Wiki</a></li>
-				<li id="disclaimer"><a href="http://microformats.org/wiki/Microformats_Wiki:General_disclaimer" title="Microformats Wiki:General disclaimer">Disclaimers</a></li>
-        <li>Powered by <a href="http://mediawiki.org/">MediaWiki</a> | <a href="http://mediatemple.net/">(mt) media temple</a></li>
-	</ul>
 </div>
 
-		
-<!-- Served in 0.516 secs. -->
 
 
 
 
 
 
-</body><!-- Mirrored from microformats.org/wiki/h-entry by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 10 Sep 2018 13:59:30 GMT --></html>
+
+
+
+
+
+</body><!-- Cached/compressed 20261106180312 --><!-- Mirrored from https://microformats.org/wiki/h-entry by HTTrack Website Copier/3.x [XR&CO], Tue, 15 Dec 2026 07:51:06 GMT --></html>
