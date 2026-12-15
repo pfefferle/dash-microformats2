@@ -8,7 +8,10 @@ from bs4 import BeautifulSoup
 ROOT = os.path.dirname(os.path.abspath(__file__))
 WIKI = 'microformats.org/wiki'
 SOURCE_DIR = os.path.join(ROOT, 'cache', 'site', WIKI)
-RESOURCES_DIR = os.path.join(ROOT, 'Microformats2.docset', 'Contents', 'Resources')
+STATIC_DIR = os.path.join(ROOT, 'static')
+DOCSET_DIR = os.path.join(ROOT, 'Microformats2.docset')
+CONTENTS_DIR = os.path.join(DOCSET_DIR, 'Contents')
+RESOURCES_DIR = os.path.join(CONTENTS_DIR, 'Resources')
 TARGET_DIR = os.path.join(RESOURCES_DIR, 'Documents', WIKI)
 INDEX = os.path.join(RESOURCES_DIR, 'docSet.dsidx')
 
@@ -106,8 +109,10 @@ def main():
     if errors:
         sys.exit('\n'.join(errors))
 
-    shutil.rmtree(TARGET_DIR, ignore_errors=True)
+    shutil.rmtree(DOCSET_DIR, ignore_errors=True)
     os.makedirs(TARGET_DIR)
+    shutil.copy(os.path.join(STATIC_DIR, 'icon.png'), DOCSET_DIR)
+    shutil.copy(os.path.join(STATIC_DIR, 'Info.plist'), CONTENTS_DIR)
     for name, html in pages.items():
         with open(os.path.join(TARGET_DIR, name), 'w', encoding='utf-8') as fp:
             fp.write(html)
@@ -120,8 +125,6 @@ def main():
             with open(os.path.join(TARGET_DIR, name), 'w', encoding='utf-8') as fp:
                 fp.write(css)
 
-    if os.path.exists(INDEX):
-        os.remove(INDEX)
     db = sqlite3.connect(INDEX)
     db.execute('CREATE TABLE searchIndex(id INTEGER PRIMARY KEY, name TEXT, type TEXT, path TEXT);')
     db.execute('CREATE UNIQUE INDEX anchor ON searchIndex (name, type, path);')

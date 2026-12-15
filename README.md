@@ -18,8 +18,10 @@ The scripts need [HTTrack](https://www.httrack.com/) and Python 3 with the packa
 To rebuild or update this docset run the following commands in the following order:
 
 1. `$ ./sync.sh` to mirror the newest version of the specs to `cache/site`
-1. `$ ./rebuild.py` to generate the docset from the mirrored pages
+1. `$ ./rebuild.py` to generate `Microformats2.docset` from the mirrored pages and the files in `static`
 1. `$ ./pack.sh` to build the tgz file for a new release
+
+The generated files are not part of the repository. To get the docset without building it, install the feed or download the tgz file of the [latest release](https://github.com/pfefferle/dash-microformats2/releases/latest).
 
 ## Release
 
