@@ -10,7 +10,7 @@ dash-microformats2 is a docset for [Dash](https://kapeli.com/dash) with the [mic
 ## Installing
 
 Open the preferences of Dash, switch to `Downloads`, click `+` and enter the feed URL
-`https://raw.githubusercontent.com/pfefferle/dash-microformats2/master/microformats2.xml`.
+`https://raw.githubusercontent.com/pfefferle/dash-microformats2/main/microformats2.xml`.
 
 ## Build
 
@@ -22,7 +22,7 @@ New pages are added automatically, if they are linked in the wiki. The build fai
 
 ## Release
 
-Run the "Release docset" workflow on the `master` branch and enter the new version. It builds the docset from the latest pages, creates the GitHub release and updates `microformats2.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
+Run the "Release docset" workflow on the `main` branch and enter the new version. It builds the docset from the latest pages, creates the GitHub release and updates `microformats2.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
 
 ## Licenses
 
